@@ -1,11 +1,11 @@
-Written Wed 30 Dec, 11:51 pm Maldives time
+Written Wed 30 Dec, 11:52 pm Maldives time
 
 MARKET CHECK
-Wed 30 Dec, 11:51 pm
-Gold 3526.43
+Wed 30 Dec, 11:52 pm
+Gold 3526.28
 
 DECISION
-DO NOT ENTER NOW. Fed minutes in 9 min, gold can jump both ways.
+DO NOT ENTER NOW. Fed minutes in 8 min, gold can jump both ways.
 Last session: BUSY
 
 SIDE NOW
@@ -30,22 +30,21 @@ Dollar STRONG: SELL
 
 LEVELS
 If you SELL
-TP 1: 3513.47, today's low, $12.96 away
-TP 2: 3500.00, round number, $26.43 away
+TP 1: 3513.47, today's low, $12.81 away
+TP 2: 3500.00, round number, $26.28 away
 
 If you BUY
-TP 1: 3550.00, round number, $23.57 away
-TP 2: 3558.80, the high of 8:05 pm, $32.36 away
+TP 1: 3550.00, round number, $23.72 away
+TP 2: 3558.80, the high of 8:05 pm, $32.52 away
 
 POC box: OUTSIDE the low, 3534.76 to 3566.44
 Today: 3513.47 to 3572.87, moved $59
 
-Last cross: BUY from 11:25 pm, still open, +$6.09
+Last cross: BUY from 11:25 pm, still open, +$5.94
 
-Next news: Fed minutes, Thu 31 Dec, 12:00 am (9 min left)
+Next news: Fed minutes, Thu 31 Dec, 12:00 am (8 min left)
 
 time_utc,open,high,low,close,volume
-2026.12.30 15:52,3537.93,3538.27,3537.11,3538.07,173
 2026.12.30 15:53,3538.11,3538.53,3536.88,3537.59,221
 2026.12.30 15:54,3537.63,3537.84,3535.61,3536.01,191
 2026.12.30 15:55,3536.05,3537.20,3535.99,3536.62,207
@@ -224,4 +223,5 @@ time_utc,open,high,low,close,volume
 2026.12.30 18:48,3525.81,3526.16,3525.18,3525.19,109
 2026.12.30 18:49,3525.45,3526.07,3525.29,3525.61,108
 2026.12.30 18:50,3525.38,3526.94,3525.36,3526.62,119
-2026.12.30 18:51,3526.63,3526.63,3526.43,3526.43,4
+2026.12.30 18:51,3526.63,3526.67,3525.95,3525.95,111
+2026.12.30 18:52,3525.93,3526.29,3525.93,3526.28,11
