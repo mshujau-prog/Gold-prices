@@ -1,8 +1,8 @@
-Written Thu 31 Dec, 4:09 pm Maldives time
+Written Thu 31 Dec, 4:10 pm Maldives time
 
 MARKET CHECK
-Thu 31 Dec, 4:09 pm
-Gold 3553.85
+Thu 31 Dec, 4:10 pm
+Gold 3552.86
 
 DECISION
 NO GOLDEN RULE TRADE NOW.
@@ -19,10 +19,10 @@ Big trend
 Daily: SELL
 Last 5 days: SELL
 
-Small signs, 5 of 6 SELL
+Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 40: SELL
-MACD: SELL
+RSI 39: SELL
+MACD: BUY
 305 line: BUY
 15 min: SELL, since 3:15 pm
 30 min: SELL, since 4:00 pm
@@ -31,22 +31,21 @@ Dollar STRONG: SELL
 
 LEVELS
 If you SELL
-TP 1: 3550.00, POC box low and round number, $3.85 away
-TP 2: 3508.94, today's low, $44.91 away
+TP 1: 3550.00, POC box low and round number, $2.86 away
+TP 2: 3508.94, today's low, $43.92 away
 
 If you BUY
-TP 1: 3579.58, POC box high and today's high, $25.73 away
-TP 2: 3600.00, round number, $46.15 away
+TP 1: 3579.58, POC box high and today's high, $26.72 away
+TP 2: 3600.00, round number, $47.14 away
 
 POC box: INSIDE, 3550.74 to 3577.82
 Today: 3508.94 to 3579.58, moved $71
 
-Last cross: SELL from 3:10 pm, still open, +$9.04
+Last cross: SELL from 3:10 pm, still open, +$9.55
 
 Next news: NFP, Fri 8 Jan, 6:30 pm (8 days left)
 
 time_utc,open,high,low,close,volume
-2026.12.31 08:10,3562.19,3562.32,3560.59,3561.64,244
 2026.12.31 08:11,3561.59,3562.89,3561.52,3562.12,183
 2026.12.31 08:12,3562.17,3562.30,3559.97,3560.17,198
 2026.12.31 08:13,3560.23,3560.72,3559.65,3560.03,293
@@ -225,4 +224,5 @@ time_utc,open,high,low,close,volume
 2026.12.31 11:06,3553.39,3554.04,3553.10,3553.54,178
 2026.12.31 11:07,3553.43,3555.51,3553.23,3554.84,243
 2026.12.31 11:08,3555.07,3555.17,3553.36,3553.56,205
-2026.12.31 11:09,3553.37,3553.85,3553.36,3553.85,10
+2026.12.31 11:09,3553.37,3554.49,3552.47,3552.89,154
+2026.12.31 11:10,3552.69,3552.93,3552.69,3552.86,7
