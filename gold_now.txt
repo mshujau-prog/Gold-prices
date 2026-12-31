@@ -1,7 +1,7 @@
-Written Thu 31 Dec, 7:15 pm Maldives time
+Written Thu 31 Dec, 7:16 pm Maldives time
 
 MARKET CHECK
-Thu 31 Dec, 7:15 pm
+Thu 31 Dec, 7:16 pm
 Gold 3581.80
 
 DECISION
@@ -20,7 +20,7 @@ Last 5 days: SELL
 
 Small signs, 5 of 6 BUY
 5 min lines: BUY
-RSI 81: BUY
+RSI 78: BUY
 MACD: BUY
 305 line: BUY
 15 min: BUY, since 7:00 pm
@@ -45,7 +45,6 @@ Last cross: BUY from 6:35 pm, target reached
 Next news: NFP, Fri 8 Jan, 6:30 pm (7 days left)
 
 time_utc,open,high,low,close,volume
-2026.12.31 11:16,3552.91,3553.58,3552.68,3553.27,148
 2026.12.31 11:17,3553.21,3555.27,3552.42,3554.81,184
 2026.12.31 11:18,3554.85,3557.44,3554.33,3556.80,242
 2026.12.31 11:19,3556.75,3557.46,3555.44,3555.74,208
@@ -224,4 +223,5 @@ time_utc,open,high,low,close,volume
 2026.12.31 14:12,3584.40,3586.17,3584.30,3585.78,534
 2026.12.31 14:13,3585.73,3586.80,3583.16,3585.55,510
 2026.12.31 14:14,3585.60,3586.49,3582.32,3582.50,533
-2026.12.31 14:15,3582.55,3583.06,3581.80,3581.80,36
+2026.12.31 14:15,3582.55,3583.06,3579.37,3580.80,743
+2026.12.31 14:16,3580.75,3581.89,3580.71,3581.80,42
