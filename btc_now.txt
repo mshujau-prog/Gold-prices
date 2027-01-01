@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 4:43 pm Maldives time
+Written Fri 1 Jan, 4:44 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 4:43 pm
-BTC 49475.88
+Fri 1 Jan, 4:44 pm
+BTC 49466.13
 
 DECISION
 WAIT for the next BTC cross.
@@ -18,7 +18,7 @@ Lower band 48952.35
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.64: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 61: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.16 loss
+MFI 61: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.06 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 pm
@@ -36,9 +36,9 @@ Big trend
 Daily: SELL
 Last 5 days: BUY
 
-Small signs, 4 of 6 BUY
+Small signs, 3 of 6 each side
 5 min lines: SELL
-RSI 51: BUY
+RSI 49: SELL
 MACD: SELL
 Parabolic: BUY
 15 min: BUY, since 11:45 am
@@ -46,12 +46,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $476 away
-TP 2: 48500.00, round number, $976 away
+TP 1: 49000.00, round number, $466 away
+TP 2: 48500.00, round number, $966 away
 
 If you BUY
-TP 1: 49664.74, today's high, $189 away
-TP 2: 50000.00, round number, $524 away
+TP 1: 49664.74, today's high, $199 away
+TP 2: 50000.00, round number, $534 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -60,7 +60,6 @@ Last cross: BUY from 4:00 pm, closed, lines touched
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 08:44,49365.15,49368.01,49352.81,49356.01,58
 1min,2027.01.01 08:45,49356.38,49380.05,49345.10,49346.62,78
 1min,2027.01.01 08:46,49347.22,49352.11,49337.63,49347.53,62
 1min,2027.01.01 08:47,49349.42,49357.16,49340.40,49341.91,65
@@ -239,4 +238,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 11:40,49451.39,49468.01,49450.16,49468.01,65
 1min,2027.01.01 11:41,49466.31,49479.70,49463.84,49469.16,61
 1min,2027.01.01 11:42,49468.37,49475.18,49464.16,49472.81,61
-1min,2027.01.01 11:43,49474.00,49475.88,49474.00,49475.88,2
+1min,2027.01.01 11:43,49474.00,49477.17,49461.93,49466.41,62
+1min,2027.01.01 11:44,49465.15,49466.44,49465.15,49466.13,4
