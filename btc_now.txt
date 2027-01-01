@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 2:11 am Maldives time
+Written Sat 2 Jan, 2:12 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 2:11 am
-BTC 48346.65
+Sat 2 Jan, 2:12 am
+BTC 48358.31
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,7 +19,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.23: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $8.13 profit
+MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $8.02 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -39,7 +39,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 22: SELL
+RSI 23: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -47,12 +47,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 48263.93, today's low, $83 away
-TP 2: 48000.00, round number, $347 away
+TP 1: 48263.93, today's low, $94 away
+TP 2: 48000.00, round number, $358 away
 
 If you BUY
-TP 1: 48500.00, round number, $153 away
-TP 2: 49000.00, round number, $653 away
+TP 1: 48500.00, round number, $142 away
+TP 2: 49000.00, round number, $642 away
 
 Today: 48263.93 to 49111.37, moved $847
 
@@ -61,7 +61,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 18:12,49079.18,49081.36,49025.37,49026.57,121
 1min,2027.01.01 18:13,49031.00,49064.74,49031.00,49048.57,86
 1min,2027.01.01 18:14,49048.70,49055.56,48998.17,49003.30,77
 1min,2027.01.01 18:15,49001.82,49031.46,48986.65,49019.67,157
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 21:08,48411.33,48447.16,48363.77,48393.88,430
 1min,2027.01.01 21:09,48395.97,48400.55,48314.49,48329.68,325
 1min,2027.01.01 21:10,48330.32,48352.17,48263.93,48328.84,365
-1min,2027.01.01 21:11,48327.54,48346.65,48327.54,48346.65,10
+1min,2027.01.01 21:11,48327.54,48372.00,48302.73,48355.43,246
+1min,2027.01.01 21:12,48357.57,48367.11,48357.57,48358.31,10
