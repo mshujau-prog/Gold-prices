@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 4:56 pm Maldives time
+Written Fri 1 Jan, 4:57 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 4:56 pm
-BTC 49429.24
+Fri 1 Jan, 4:57 pm
+BTC 49422.58
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48952.35
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.64: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 62: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.69 loss
+MFI 62: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.62 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 45: SELL
+RSI 44: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: BUY, since 11:45 am
@@ -49,12 +49,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $429 away
-TP 2: 48500.00, round number, $929 away
+TP 1: 49000.00, round number, $423 away
+TP 2: 48500.00, round number, $923 away
 
 If you BUY
-TP 1: 49500.00, round number, $71 away
-TP 2: 49664.74, today's high, $236 away
+TP 1: 49500.00, round number, $77 away
+TP 2: 49664.74, today's high, $242 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: SELL from 4:45 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 08:57,49340.28,49344.39,49321.60,49331.89,59
 1min,2027.01.01 08:58,49330.55,49342.58,49320.38,49330.08,68
 1min,2027.01.01 08:59,49330.09,49337.94,49327.56,49329.95,56
 1min,2027.01.01 09:00,49329.26,49337.46,49326.11,49333.57,54
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 11:53,49440.00,49440.00,49430.27,49430.27,59
 1min,2027.01.01 11:54,49432.90,49432.93,49410.57,49420.40,77
 1min,2027.01.01 11:55,49420.39,49434.50,49419.84,49430.32,58
-1min,2027.01.01 11:56,49430.32,49430.32,49429.24,49429.24,2
+1min,2027.01.01 11:56,49430.32,49430.32,49414.41,49425.21,61
+1min,2027.01.01 11:57,49425.14,49425.14,49422.58,49422.58,2
