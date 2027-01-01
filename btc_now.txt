@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 7:27 pm Maldives time
+Written Fri 1 Jan, 7:28 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 7:27 pm
-BTC 49254.59
+Fri 1 Jan, 7:28 pm
+BTC 49244.58
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 49010.36
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.54: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 59: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $0.94 loss
+MFI 59: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $0.84 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 5 of 6 SELL
 5 min lines: SELL
-RSI 31: SELL
+RSI 30: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 7:15 pm
@@ -49,12 +49,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $255 away
-TP 2: 48500.00, round number, $755 away
+TP 1: 49000.00, round number, $245 away
+TP 2: 48500.00, round number, $745 away
 
 If you BUY
-TP 1: 49500.00, round number, $245 away
-TP 2: 49664.74, today's high, $410 away
+TP 1: 49500.00, round number, $255 away
+TP 2: 49664.74, today's high, $420 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: SELL from 7:15 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 11:28,49502.31,49525.54,49498.82,49525.53,63
 1min,2027.01.01 11:29,49520.54,49520.54,49501.30,49519.61,63
 1min,2027.01.01 11:30,49516.11,49518.15,49464.91,49481.54,99
 1min,2027.01.01 11:31,49482.14,49498.43,49469.56,49487.02,82
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 14:24,49254.31,49263.54,49208.36,49254.84,106
 1min,2027.01.01 14:25,49254.49,49263.35,49236.14,49259.13,77
 1min,2027.01.01 14:26,49259.92,49271.13,49224.60,49246.76,101
-1min,2027.01.01 14:27,49246.76,49254.59,49245.67,49254.59,6
+1min,2027.01.01 14:27,49246.76,49258.01,49237.02,49241.90,76
+1min,2027.01.01 14:28,49244.34,49244.58,49244.34,49244.58,2
