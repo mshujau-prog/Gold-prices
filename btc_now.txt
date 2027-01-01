@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 1:16 am Maldives time
+Written Sat 2 Jan, 1:17 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 1:16 am
-BTC 48981.07
+Sat 2 Jan, 1:17 am
+BTC 48969.58
 
 DECISION
 WAIT for the next BTC cross.
@@ -12,7 +12,7 @@ BOLLINGER, 1 hour
 BUY signal is running, from 8:00 pm
 Entry 48889.39
 SL 48400.50
-Now $0.92 profit at 0.01 lot
+Now $0.80 profit at 0.01 lot
 Possible target about 49212.20, it moves every hour
 Too late to enter. It closes at the middle line.
 Upper band 49562.07
@@ -21,7 +21,7 @@ Lower band 48862.34
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.32: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 59: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $1.79 profit
+MFI 57: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $1.91 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -39,9 +39,9 @@ Big trend
 Daily: SELL
 Last 5 days: BUY
 
-Small signs, 5 of 6 SELL
-5 min lines: BUY
-RSI 42: SELL
+Small signs, 6 of 6 SELL
+5 min lines: SELL
+RSI 41: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -49,12 +49,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 48883.22, today's low, $98 away
-TP 2: 48548.22, yesterday's low, $433 away
+TP 1: 48883.22, today's low, $86 away
+TP 2: 48548.22, yesterday's low, $421 away
 
 If you BUY
-TP 1: 49111.37, today's high, $130 away
-TP 2: 49500.00, round number, $519 away
+TP 1: 49111.37, today's high, $142 away
+TP 2: 49500.00, round number, $530 away
 
 Today: 48883.22 to 49111.37, moved $228
 
@@ -63,8 +63,6 @@ Last cross: BUY from 12:35 am, SL reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 17:16,49275.49,49275.49,49241.46,49247.24,79
-1min,2027.01.01 17:17,49248.79,49260.84,49241.45,49245.43,75
 1min,2027.01.01 17:18,49243.55,49265.75,49225.81,49253.46,91
 1min,2027.01.01 17:19,49249.17,49264.58,49229.13,49229.52,76
 1min,2027.01.01 17:20,49231.53,49257.50,49222.11,49248.44,88
@@ -243,3 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 20:13,49015.51,49024.51,49010.25,49015.19,70
 1min,2027.01.01 20:14,49016.18,49016.18,48989.63,49008.75,72
 1min,2027.01.01 20:15,49007.57,49007.57,48974.74,48981.07,70
+1min,2027.01.01 20:16,48980.02,48985.73,48939.44,48969.48,116
+1min,2027.01.01 20:17,48969.58,48969.58,48969.58,48969.58,1
