@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 8:36 pm Maldives time
+Written Fri 1 Jan, 8:37 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 8:36 pm
-BTC 48895.00
+Fri 1 Jan, 8:37 pm
+BTC 48902.78
 
 DECISION
 WAIT for the next BTC cross.
@@ -12,7 +12,7 @@ BOLLINGER, 1 hour
 BUY signal is running, from 8:00 pm
 Entry 48889.39
 SL 48400.50
-Now $0.06 profit at 0.01 lot
+Now $0.13 profit at 0.01 lot
 Possible target about 49283.58, it moves every hour
 Too late to enter. It closes at the middle line.
 Upper band 49599.97
@@ -21,7 +21,7 @@ Lower band 48967.19
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.37: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 53: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.65 profit
+MFI 53: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.57 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 38: SELL
+RSI 39: SELL
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since 7:15 pm
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 48548.22, today's low, $347 away
-TP 2: 48147.21, yesterday's low, $748 away
+TP 1: 48548.22, today's low, $355 away
+TP 2: 48147.21, yesterday's low, $756 away
 
 If you BUY
-TP 1: 49000.00, round number, $105 away
-TP 2: 49500.00, round number, $605 away
+TP 1: 49000.00, round number, $97 away
+TP 2: 49500.00, round number, $597 away
 
 Today: 48548.22 to 49664.74, moved $1117
 
@@ -63,7 +63,6 @@ Last cross: SELL from 7:15 pm, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 12:37,49378.75,49383.26,49373.26,49380.69,58
 1min,2027.01.01 12:38,49380.93,49400.84,49377.47,49399.56,63
 1min,2027.01.01 12:39,49400.08,49400.08,49372.82,49378.83,79
 1min,2027.01.01 12:40,49377.71,49385.71,49376.70,49378.17,59
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 15:33,48905.37,48912.77,48818.43,48850.34,128
 1min,2027.01.01 15:34,48853.05,48873.95,48808.36,48848.92,111
 1min,2027.01.01 15:35,48850.21,48897.62,48849.62,48893.46,83
-1min,2027.01.01 15:36,48895.38,48895.38,48895.00,48895.00,2
+1min,2027.01.01 15:36,48895.38,48925.35,48884.09,48904.98,98
+1min,2027.01.01 15:37,48904.63,48904.63,48902.78,48902.78,2
