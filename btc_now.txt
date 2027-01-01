@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 3:35 am Maldives time
+Written Sat 2 Jan, 3:36 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 3:35 am
-BTC 47741.64
+Sat 2 Jan, 3:36 am
+BTC 47783.88
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $14.18 profit
+MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $13.76 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -37,7 +37,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 36: SELL
+RSI 38: SELL
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -45,12 +45,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $242 away
-TP 2: 47382.31, today's low, $359 away
+TP 1: 47500.00, round number, $284 away
+TP 2: 47382.31, today's low, $402 away
 
 If you BUY
-TP 1: 48000.00, round number, $258 away
-TP 2: 48500.00, round number, $758 away
+TP 1: 48000.00, round number, $216 away
+TP 2: 48500.00, round number, $716 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -59,7 +59,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 19:36,49060.75,49081.75,49059.35,49071.60,64
 1min,2027.01.01 19:37,49071.22,49075.30,49056.71,49064.43,55
 1min,2027.01.01 19:38,49064.67,49088.45,49064.29,49077.83,68
 1min,2027.01.01 19:39,49078.50,49094.84,49072.45,49084.32,65
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 22:32,47676.41,47732.43,47670.31,47719.38,122
 1min,2027.01.01 22:33,47718.19,47750.55,47714.33,47725.19,90
 1min,2027.01.01 22:34,47726.52,47750.66,47709.98,47750.48,79
-1min,2027.01.01 22:35,47748.62,47748.80,47741.64,47741.64,4
+1min,2027.01.01 22:35,47748.62,47784.26,47734.66,47777.71,107
+1min,2027.01.01 22:36,47777.76,47783.88,47776.47,47783.88,7
