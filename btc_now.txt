@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 5:40 pm Maldives time
+Written Fri 1 Jan, 5:41 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 5:40 pm
-BTC 49383.50
+Fri 1 Jan, 5:41 pm
+BTC 49375.36
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48970.47
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.53: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.23 loss
+MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.15 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 5 of 6 SELL
 5 min lines: SELL
-RSI 42: SELL
+RSI 41: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 5:30 pm
@@ -49,12 +49,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $384 away
-TP 2: 48500.00, round number, $884 away
+TP 1: 49000.00, round number, $375 away
+TP 2: 48500.00, round number, $875 away
 
 If you BUY
-TP 1: 49500.00, round number, $116 away
-TP 2: 49664.74, today's high, $281 away
+TP 1: 49500.00, round number, $125 away
+TP 2: 49664.74, today's high, $289 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: SELL from 4:45 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 09:41,49461.13,49475.22,49446.26,49448.71,73
 1min,2027.01.01 09:42,49448.72,49469.09,49446.52,49461.73,62
 1min,2027.01.01 09:43,49462.54,49464.76,49450.38,49450.79,62
 1min,2027.01.01 09:44,49452.38,49459.69,49450.39,49452.03,58
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 12:37,49378.75,49383.26,49373.26,49380.69,58
 1min,2027.01.01 12:38,49380.93,49400.84,49377.47,49399.56,63
 1min,2027.01.01 12:39,49400.08,49400.08,49372.82,49378.83,79
-1min,2027.01.01 12:40,49377.71,49383.50,49377.71,49383.50,4
+1min,2027.01.01 12:40,49377.71,49385.71,49376.70,49378.17,59
+1min,2027.01.01 12:41,49376.63,49376.63,49375.36,49375.36,2
