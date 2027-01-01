@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 3:27 am Maldives time
+Written Sat 2 Jan, 3:28 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 3:27 am
-BTC 47772.22
+Sat 2 Jan, 3:28 am
+BTC 47815.49
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $13.88 profit
+MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $13.45 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -37,7 +37,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 37: SELL
+RSI 38: SELL
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -45,12 +45,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $272 away
-TP 2: 47382.31, today's low, $390 away
+TP 1: 47500.00, round number, $315 away
+TP 2: 47382.31, today's low, $433 away
 
 If you BUY
-TP 1: 48000.00, round number, $228 away
-TP 2: 48500.00, round number, $728 away
+TP 1: 48000.00, round number, $185 away
+TP 2: 48500.00, round number, $685 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -59,7 +59,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 19:28,49014.88,49045.10,49013.91,49032.31,70
 1min,2027.01.01 19:29,49033.23,49056.09,49028.35,49046.78,69
 1min,2027.01.01 19:30,49045.48,49082.97,49040.03,49081.99,78
 1min,2027.01.01 19:31,49080.58,49105.24,49057.67,49089.97,82
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 22:24,47882.38,47911.34,47864.09,47864.09,98
 1min,2027.01.01 22:25,47866.39,47896.79,47817.64,47821.53,131
 1min,2027.01.01 22:26,47815.27,47815.27,47744.44,47790.05,154
-1min,2027.01.01 22:27,47787.81,47787.81,47772.22,47772.22,7
+1min,2027.01.01 22:27,47787.81,47840.70,47770.86,47818.59,113
+1min,2027.01.01 22:28,47818.24,47818.24,47813.43,47815.49,4
