@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 4:18 pm Maldives time
+Written Fri 1 Jan, 4:19 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 4:18 pm
-BTC 49576.34
+Fri 1 Jan, 4:19 pm
+BTC 49551.20
 
 DECISION
 BTC BUY cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48952.35
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.64: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 60: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $4.16 loss
+MFI 60: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.91 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 BUY
 5 min lines: BUY
-RSI 65: BUY
+RSI 61: BUY
 MACD: BUY
 Parabolic: BUY
 15 min: BUY, since 11:45 am
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49500.00, round number, $76 away
-TP 2: 49000.00, round number, $576 away
+TP 1: 49500.00, round number, $51 away
+TP 2: 49000.00, round number, $551 away
 
 If you BUY
-TP 1: 49664.74, today's high, $88 away
-TP 2: 50000.00, round number, $424 away
+TP 1: 49664.74, today's high, $114 away
+TP 2: 50000.00, round number, $449 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: BUY from 4:00 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 08:19,49377.09,49390.85,49347.59,49349.94,70
 1min,2027.01.01 08:20,49349.67,49349.67,49333.68,49336.64,64
 1min,2027.01.01 08:21,49336.54,49357.03,49334.70,49352.98,64
 1min,2027.01.01 08:22,49352.77,49355.32,49336.64,49348.10,65
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 11:15,49575.18,49577.56,49552.65,49554.93,79
 1min,2027.01.01 11:16,49553.62,49591.87,49553.62,49591.87,74
 1min,2027.01.01 11:17,49589.48,49589.93,49571.17,49576.26,75
-1min,2027.01.01 11:18,49576.34,49576.34,49576.34,49576.34,1
+1min,2027.01.01 11:18,49576.34,49577.35,49551.75,49551.75,74
+1min,2027.01.01 11:19,49551.82,49551.89,49551.20,49551.20,4
