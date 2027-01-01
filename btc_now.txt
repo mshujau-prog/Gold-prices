@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 2:22 am Maldives time
+Written Sat 2 Jan, 2:23 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 2:22 am
-BTC 48036.30
+Sat 2 Jan, 2:23 am
+BTC 47993.19
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,7 +19,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.19: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 46: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $11.24 profit
+MFI 46: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $11.67 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -39,7 +39,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 23: SELL
+RSI 21: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -47,12 +47,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 47802.99, today's low, $233 away
-TP 2: 47500.00, round number, $536 away
+TP 1: 47802.99, today's low, $190 away
+TP 2: 47500.00, round number, $493 away
 
 If you BUY
-TP 1: 48500.00, round number, $464 away
-TP 2: 49000.00, round number, $964 away
+TP 1: 48500.00, round number, $507 away
+TP 2: 49111.37, today's high, $1118 away
 
 Today: 47802.99 to 49111.37, moved $1308
 
@@ -61,7 +61,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 18:23,48999.26,49025.93,48997.76,49016.46,73
 1min,2027.01.01 18:24,49016.46,49025.75,48987.41,48987.78,71
 1min,2027.01.01 18:25,48987.82,49011.75,48985.41,49000.48,69
 1min,2027.01.01 18:26,48999.06,49036.74,48996.78,49030.10,72
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 21:19,47868.33,47944.39,47815.75,47909.40,723
 1min,2027.01.01 21:20,47908.88,48002.79,47886.87,47933.90,512
 1min,2027.01.01 21:21,47930.06,48060.72,47930.06,48032.74,335
-1min,2027.01.01 21:22,48033.00,48037.73,48033.00,48036.30,4
+1min,2027.01.01 21:22,48033.00,48071.57,47959.34,48007.10,268
+1min,2027.01.01 21:23,48008.89,48008.89,47993.19,47993.19,7
