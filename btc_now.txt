@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 2:34 pm Maldives time
+Written Fri 1 Jan, 2:35 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 2:34 pm
-BTC 49469.46
+Fri 1 Jan, 2:35 pm
+BTC 49475.22
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,8 +17,8 @@ Middle line 49400.08
 Lower band 48434.12
 
 DEMARKER AND MFI, 1 hour
-DeMarker 0.65: SELL running from 11:00 am, entry 49088.71, SL 49579.60, now $3.81 loss
-MFI 54: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.09 loss
+DeMarker 0.65: SELL running from 11:00 am, entry 49088.71, SL 49579.60, now $3.87 loss
+MFI 54: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.15 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 pm
@@ -46,12 +46,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $469 away
-TP 2: 48500.00, round number, $969 away
+TP 1: 49000.00, round number, $475 away
+TP 2: 48500.00, round number, $975 away
 
 If you BUY
-TP 1: 49664.74, today's high, $195 away
-TP 2: 50000.00, round number, $531 away
+TP 1: 49664.74, today's high, $190 away
+TP 2: 50000.00, round number, $525 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -239,4 +239,4 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 09:31,49487.40,49516.14,49473.38,49487.48,106
 1min,2027.01.01 09:32,49487.59,49496.55,49456.81,49467.27,86
 1min,2027.01.01 09:33,49468.34,49470.15,49454.23,49458.56,62
-1min,2027.01.01 09:34,49454.32,49471.99,49454.32,49469.46,9
+1min,2027.01.01 09:34,49454.32,49477.72,49454.32,49475.22,70
