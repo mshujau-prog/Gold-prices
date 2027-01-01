@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 6:48 pm Maldives time
+Written Fri 1 Jan, 6:49 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 6:48 pm
-BTC 49507.78
+Fri 1 Jan, 6:49 pm
+BTC 49505.25
 
 DECISION
 BTC BUY cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48989.97
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.60: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 56: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.48 loss
+MFI 56: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.45 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 BUY
 5 min lines: BUY
-RSI 61: BUY
+RSI 60: BUY
 MACD: BUY
 Parabolic: BUY
 15 min: BUY, since 6:45 pm
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $508 away
-TP 2: 48147.21, yesterday's low, $1361 away
+TP 1: 49000.00, round number, $505 away
+TP 2: 48147.21, yesterday's low, $1358 away
 
 If you BUY
-TP 1: 49664.74, today's high, $157 away
-TP 2: 50000.00, round number, $492 away
+TP 1: 49664.74, today's high, $159 away
+TP 2: 50000.00, round number, $495 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: BUY from 6:15 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 10:49,49465.46,49474.11,49452.08,49455.98,61
 1min,2027.01.01 10:50,49457.21,49467.86,49454.59,49467.86,63
 1min,2027.01.01 10:51,49469.23,49487.10,49459.65,49461.68,74
 1min,2027.01.01 10:52,49461.54,49473.36,49454.43,49463.89,65
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 13:45,49496.13,49515.96,49492.47,49511.29,70
 1min,2027.01.01 13:46,49512.11,49545.73,49488.91,49494.06,88
 1min,2027.01.01 13:47,49493.63,49507.62,49485.81,49507.13,73
-1min,2027.01.01 13:48,49507.78,49507.78,49507.78,49507.78,1
+1min,2027.01.01 13:48,49507.78,49522.85,49503.40,49505.79,73
+1min,2027.01.01 13:49,49505.25,49505.25,49505.25,49505.25,1
