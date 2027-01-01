@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 7:02 pm Maldives time
+Written Fri 1 Jan, 7:03 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 7:02 pm
-BTC 49496.66
+Fri 1 Jan, 7:03 pm
+BTC 49471.26
 
 DECISION
 BTC BUY cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 49010.36
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.60: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 61: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.37 loss
+MFI 61: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.11 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 BUY
 5 min lines: BUY
-RSI 58: BUY
+RSI 54: BUY
 MACD: BUY
 Parabolic: BUY
 15 min: BUY, since 6:45 pm
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $497 away
-TP 2: 48500.00, round number, $997 away
+TP 1: 49000.00, round number, $471 away
+TP 2: 48500.00, round number, $971 away
 
 If you BUY
-TP 1: 49664.74, today's high, $168 away
-TP 2: 50000.00, round number, $503 away
+TP 1: 49664.74, today's high, $193 away
+TP 2: 50000.00, round number, $529 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: BUY from 6:15 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 11:03,49559.23,49572.62,49552.96,49556.58,92
 1min,2027.01.01 11:04,49556.96,49594.00,49556.96,49577.39,98
 1min,2027.01.01 11:05,49575.54,49596.93,49555.54,49555.54,93
 1min,2027.01.01 11:06,49558.29,49570.52,49528.14,49530.09,84
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 13:59,49475.53,49476.07,49465.57,49473.18,58
 1min,2027.01.01 14:00,49471.51,49517.90,49471.51,49514.08,81
 1min,2027.01.01 14:01,49514.80,49514.80,49488.48,49495.08,75
-1min,2027.01.01 14:02,49496.66,49496.66,49496.66,49496.66,1
+1min,2027.01.01 14:02,49496.66,49504.30,49476.45,49476.45,66
+1min,2027.01.01 14:03,49477.91,49477.91,49466.36,49471.26,9
