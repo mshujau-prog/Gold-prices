@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 3:43 pm Maldives time
+Written Fri 1 Jan, 3:44 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 3:43 pm
-BTC 49451.14
+Fri 1 Jan, 3:44 pm
+BTC 49450.84
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -63,7 +63,6 @@ Last cross: SELL from 3:30 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 07:44,49280.19,49290.68,49277.85,49284.93,64
 1min,2027.01.01 07:45,49286.01,49288.12,49280.12,49285.25,55
 1min,2027.01.01 07:46,49284.48,49294.63,49284.48,49292.61,60
 1min,2027.01.01 07:47,49293.54,49300.99,49289.70,49293.03,60
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 10:40,49444.69,49469.53,49444.64,49456.23,70
 1min,2027.01.01 10:41,49455.39,49475.67,49454.45,49454.45,75
 1min,2027.01.01 10:42,49459.24,49466.61,49437.20,49450.96,75
-1min,2027.01.01 10:43,49449.73,49451.56,49449.73,49451.14,4
+1min,2027.01.01 10:43,49449.73,49481.71,49449.73,49458.40,83
+1min,2027.01.01 10:44,49455.97,49456.82,49450.84,49450.84,5
