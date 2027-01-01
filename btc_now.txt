@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 7:40 pm Maldives time
+Written Fri 1 Jan, 7:41 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 7:40 pm
-BTC 48802.23
+Fri 1 Jan, 7:41 pm
+BTC 48919.29
 
 DECISION
 WAIT for the next BTC cross.
@@ -18,7 +18,7 @@ Lower band 49010.36
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.35: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 55: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.58 profit
+MFI 54: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.41 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -38,7 +38,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 20: SELL
+RSI 30: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 7:15 pm
@@ -46,12 +46,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 48548.22, today's low, $254 away
-TP 2: 48147.21, yesterday's low, $655 away
+TP 1: 48548.22, today's low, $371 away
+TP 2: 48147.21, yesterday's low, $772 away
 
 If you BUY
-TP 1: 49000.00, round number, $198 away
-TP 2: 49500.00, round number, $698 away
+TP 1: 49000.00, round number, $81 away
+TP 2: 49500.00, round number, $581 away
 
 Today: 48548.22 to 49664.74, moved $1117
 
@@ -60,7 +60,6 @@ Last cross: SELL from 7:15 pm, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 11:41,49466.31,49479.70,49463.84,49469.16,61
 1min,2027.01.01 11:42,49468.37,49475.18,49464.16,49472.81,61
 1min,2027.01.01 11:43,49474.00,49477.17,49461.93,49466.41,62
 1min,2027.01.01 11:44,49465.15,49476.70,49455.04,49459.12,62
@@ -239,4 +238,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 14:37,48759.85,48832.49,48743.83,48816.77,319
 1min,2027.01.01 14:38,48813.18,48849.69,48773.59,48833.77,239
 1min,2027.01.01 14:39,48836.22,48845.06,48751.84,48797.91,201
-1min,2027.01.01 14:40,48800.06,48802.23,48798.93,48802.23,4
+1min,2027.01.01 14:40,48800.06,48952.45,48796.21,48918.50,262
+1min,2027.01.01 14:41,48917.49,48919.29,48917.49,48919.29,2
