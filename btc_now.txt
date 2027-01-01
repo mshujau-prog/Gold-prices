@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 2:47 am Maldives time
+Written Sat 2 Jan, 2:48 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 2:47 am
-BTC 47597.29
+Sat 2 Jan, 2:48 am
+BTC 47535.17
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,7 +19,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 42: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $15.63 profit
+MFI 42: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $16.25 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -39,7 +39,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 23: SELL
+RSI 22: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -47,12 +47,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $97 away
-TP 2: 47382.31, today's low, $215 away
+TP 1: 47382.31, today's low, $153 away
+TP 2: 47000.00, round number, $535 away
 
 If you BUY
-TP 1: 48000.00, round number, $403 away
-TP 2: 48500.00, round number, $903 away
+TP 1: 48000.00, round number, $465 away
+TP 2: 48500.00, round number, $965 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -61,7 +61,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 18:48,49006.39,49021.43,49002.20,49016.88,81
 1min,2027.01.01 18:49,49015.87,49017.76,49000.49,49009.11,78
 1min,2027.01.01 18:50,49006.86,49024.18,49006.10,49020.65,70
 1min,2027.01.01 18:51,49021.78,49042.83,49017.91,49039.98,77
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 21:44,47648.88,47660.38,47581.09,47616.94,233
 1min,2027.01.01 21:45,47616.10,47647.18,47566.25,47608.09,278
 1min,2027.01.01 21:46,47609.56,47616.28,47568.28,47599.59,224
-1min,2027.01.01 21:47,47598.98,47598.98,47597.29,47597.29,4
+1min,2027.01.01 21:47,47598.98,47616.94,47517.83,47528.87,262
+1min,2027.01.01 21:48,47525.09,47535.17,47520.64,47535.17,9
