@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 3:39 am Maldives time
+Written Sat 2 Jan, 3:40 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 3:39 am
-BTC 47729.65
+Sat 2 Jan, 3:40 am
+BTC 47778.51
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 35: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $14.30 profit
+MFI 35: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $13.82 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -37,7 +37,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 35: SELL
+RSI 37: SELL
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -45,12 +45,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $230 away
-TP 2: 47382.31, today's low, $347 away
+TP 1: 47500.00, round number, $279 away
+TP 2: 47382.31, today's low, $396 away
 
 If you BUY
-TP 1: 48000.00, round number, $270 away
-TP 2: 48500.00, round number, $770 away
+TP 1: 48000.00, round number, $221 away
+TP 2: 48500.00, round number, $721 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -59,7 +59,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 19:40,49086.83,49086.83,49069.45,49083.75,64
 1min,2027.01.01 19:41,49083.50,49083.50,49066.87,49081.38,58
 1min,2027.01.01 19:42,49080.59,49093.56,49079.48,49092.45,64
 1min,2027.01.01 19:43,49092.40,49095.58,49076.71,49081.08,62
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 22:36,47777.76,47804.36,47768.79,47795.24,86
 1min,2027.01.01 22:37,47795.03,47795.03,47728.94,47728.94,86
 1min,2027.01.01 22:38,47726.30,47753.85,47589.09,47729.27,330
-1min,2027.01.01 22:39,47727.01,47740.13,47724.37,47729.65,12
+1min,2027.01.01 22:39,47727.01,47788.82,47722.83,47782.03,149
+1min,2027.01.01 22:40,47782.17,47795.68,47778.51,47778.51,16
