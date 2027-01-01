@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 7:56 pm Maldives time
+Written Fri 1 Jan, 7:57 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 7:56 pm
-BTC 48855.91
+Fri 1 Jan, 7:57 pm
+BTC 48875.96
 
 DECISION
 WAIT for the next BTC cross.
@@ -18,7 +18,7 @@ Lower band 49010.36
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.35: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 53: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.04 profit
+MFI 53: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.84 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -38,7 +38,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 29: SELL
+RSI 31: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 7:15 pm
@@ -46,12 +46,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 48548.22, today's low, $308 away
-TP 2: 48147.21, yesterday's low, $709 away
+TP 1: 48548.22, today's low, $328 away
+TP 2: 48147.21, yesterday's low, $729 away
 
 If you BUY
-TP 1: 49000.00, round number, $144 away
-TP 2: 49500.00, round number, $644 away
+TP 1: 49000.00, round number, $124 away
+TP 2: 49500.00, round number, $624 away
 
 Today: 48548.22 to 49664.74, moved $1117
 
@@ -60,7 +60,6 @@ Last cross: SELL from 7:15 pm, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 11:57,49425.14,49425.14,49381.77,49393.36,80
 1min,2027.01.01 11:58,49394.49,49409.40,49394.49,49407.19,56
 1min,2027.01.01 11:59,49409.26,49409.26,49396.56,49407.94,56
 1min,2027.01.01 12:00,49403.50,49417.83,49403.50,49417.83,63
@@ -239,4 +238,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 14:53,48892.95,48892.95,48848.11,48869.51,97
 1min,2027.01.01 14:54,48868.36,48890.70,48860.32,48863.48,90
 1min,2027.01.01 14:55,48864.50,48876.32,48834.03,48857.17,102
-1min,2027.01.01 14:56,48858.11,48858.11,48855.91,48855.91,2
+1min,2027.01.01 14:56,48858.11,48885.34,48830.54,48885.34,101
+1min,2027.01.01 14:57,48880.59,48881.81,48875.96,48875.96,3
