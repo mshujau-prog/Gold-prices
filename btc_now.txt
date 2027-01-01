@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 3:01 am Maldives time
+Written Sat 2 Jan, 3:02 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 3:01 am
-BTC 47766.70
+Sat 2 Jan, 3:02 am
+BTC 47792.07
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 37: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $13.93 profit
+MFI 37: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $13.68 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -37,7 +37,7 @@ Last 5 days: BUY
 
 Small signs, 5 of 6 SELL
 5 min lines: SELL
-RSI 32: SELL
+RSI 33: SELL
 MACD: SELL
 Parabolic: BUY
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -45,12 +45,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $267 away
-TP 2: 47382.31, today's low, $384 away
+TP 1: 47500.00, round number, $292 away
+TP 2: 47382.31, today's low, $410 away
 
 If you BUY
-TP 1: 48000.00, round number, $233 away
-TP 2: 48500.00, round number, $733 away
+TP 1: 48000.00, round number, $208 away
+TP 2: 48500.00, round number, $708 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -59,7 +59,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 19:02,48923.65,48925.04,48883.22,48883.22,91
 1min,2027.01.01 19:03,48886.33,48920.09,48886.33,48918.57,103
 1min,2027.01.01 19:04,48919.48,48928.65,48909.48,48914.62,62
 1min,2027.01.01 19:05,48912.69,48921.04,48899.27,48908.78,77
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 21:58,47722.29,47815.60,47718.21,47813.40,186
 1min,2027.01.01 21:59,47814.54,47826.03,47769.92,47779.33,157
 1min,2027.01.01 22:00,47778.94,47793.69,47743.88,47765.61,183
-1min,2027.01.01 22:01,47766.70,47766.70,47766.70,47766.70,1
+1min,2027.01.01 22:01,47766.70,47790.20,47752.42,47785.41,126
+1min,2027.01.01 22:02,47785.51,47792.07,47785.51,47792.07,3
