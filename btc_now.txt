@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 4:06 pm Maldives time
+Written Fri 1 Jan, 4:07 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 4:06 pm
-BTC 49558.14
+Fri 1 Jan, 4:07 pm
+BTC 49530.67
 
 DECISION
 BTC BUY cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48952.35
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.64: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 60: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.98 loss
+MFI 60: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.71 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 BUY
 5 min lines: BUY
-RSI 64: BUY
+RSI 60: BUY
 MACD: BUY
 Parabolic: BUY
 15 min: BUY, since 11:45 am
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49500.00, round number, $58 away
-TP 2: 49000.00, round number, $558 away
+TP 1: 49000.00, round number, $531 away
+TP 2: 48147.21, yesterday's low, $1383 away
 
 If you BUY
-TP 1: 49664.74, today's high, $107 away
-TP 2: 50000.00, round number, $442 away
+TP 1: 49664.74, today's high, $134 away
+TP 2: 50000.00, round number, $469 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: BUY from 4:00 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 08:07,49357.21,49379.60,49301.57,49326.51,88
 1min,2027.01.01 08:08,49325.78,49350.75,49322.38,49350.75,82
 1min,2027.01.01 08:09,49347.80,49355.45,49337.56,49340.43,68
 1min,2027.01.01 08:10,49340.51,49342.01,49318.73,49325.61,74
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 11:03,49559.23,49572.62,49552.96,49556.58,92
 1min,2027.01.01 11:04,49556.96,49594.00,49556.96,49577.39,98
 1min,2027.01.01 11:05,49575.54,49596.93,49555.54,49555.54,93
-1min,2027.01.01 11:06,49558.29,49558.74,49556.96,49558.14,4
+1min,2027.01.01 11:06,49558.29,49570.52,49528.14,49530.09,84
+1min,2027.01.01 11:07,49530.67,49530.67,49530.67,49530.67,1
