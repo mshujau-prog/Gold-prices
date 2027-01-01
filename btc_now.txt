@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 4:47 pm Maldives time
+Written Fri 1 Jan, 4:48 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 4:47 pm
-BTC 49487.01
+Fri 1 Jan, 4:48 pm
+BTC 49466.05
 
 DECISION
 BTC SELL cross just started.
@@ -21,7 +21,7 @@ Lower band 48952.35
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.64: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 62: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.27 loss
+MFI 62: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.06 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 pm
@@ -39,9 +39,9 @@ Big trend
 Daily: SELL
 Last 5 days: BUY
 
-Small signs, 4 of 6 BUY
+Small signs, 3 of 6 each side
 5 min lines: SELL
-RSI 52: BUY
+RSI 49: SELL
 MACD: SELL
 Parabolic: BUY
 15 min: BUY, since 11:45 am
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $487 away
-TP 2: 48500.00, round number, $987 away
+TP 1: 49000.00, round number, $466 away
+TP 2: 48500.00, round number, $966 away
 
 If you BUY
-TP 1: 49664.74, today's high, $178 away
-TP 2: 50000.00, round number, $513 away
+TP 1: 49664.74, today's high, $199 away
+TP 2: 50000.00, round number, $534 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: SELL from 4:45 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 08:48,49341.92,49355.77,49337.16,49352.01,59
 1min,2027.01.01 08:49,49351.97,49355.07,49340.51,49341.70,57
 1min,2027.01.01 08:50,49343.50,49354.16,49334.53,49343.89,67
 1min,2027.01.01 08:51,49336.93,49346.46,49335.31,49343.99,62
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 11:44,49465.15,49476.70,49455.04,49459.12,62
 1min,2027.01.01 11:45,49459.09,49492.93,49457.98,49487.88,71
 1min,2027.01.01 11:46,49488.10,49495.48,49472.64,49478.03,66
-1min,2027.01.01 11:47,49483.19,49489.36,49483.19,49487.01,9
+1min,2027.01.01 11:47,49483.19,49491.48,49464.82,49466.04,67
+1min,2027.01.01 11:48,49466.05,49466.05,49466.05,49466.05,1
