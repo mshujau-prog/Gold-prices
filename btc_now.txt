@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 5:22 pm Maldives time
+Written Fri 1 Jan, 5:23 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 5:22 pm
-BTC 49373.16
+Fri 1 Jan, 5:23 pm
+BTC 49365.54
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48970.47
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.53: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 50: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.13 loss
+MFI 50: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.05 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 39: SELL
+RSI 38: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: BUY, since 11:45 am
@@ -49,12 +49,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $373 away
-TP 2: 48500.00, round number, $873 away
+TP 1: 49000.00, round number, $366 away
+TP 2: 48500.00, round number, $866 away
 
 If you BUY
-TP 1: 49500.00, round number, $127 away
-TP 2: 49664.74, today's high, $292 away
+TP 1: 49500.00, round number, $134 away
+TP 2: 49664.74, today's high, $299 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: SELL from 4:45 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 09:23,49413.05,49420.72,49411.89,49415.61,57
 1min,2027.01.01 09:24,49415.61,49429.11,49415.61,49422.02,65
 1min,2027.01.01 09:25,49421.14,49450.89,49420.92,49448.54,72
 1min,2027.01.01 09:26,49448.54,49453.29,49440.62,49447.50,61
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 12:19,49387.47,49390.03,49370.26,49370.26,64
 1min,2027.01.01 12:20,49368.39,49388.08,49333.37,49356.87,110
 1min,2027.01.01 12:21,49357.15,49376.21,49357.15,49376.12,68
-1min,2027.01.01 12:22,49373.16,49373.16,49373.16,49373.16,1
+1min,2027.01.01 12:22,49373.16,49376.45,49360.43,49365.67,63
+1min,2027.01.01 12:23,49367.05,49367.05,49365.54,49365.54,2
