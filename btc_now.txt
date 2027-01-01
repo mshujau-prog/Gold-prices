@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 6:33 pm Maldives time
+Written Fri 1 Jan, 6:34 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 6:33 pm
-BTC 49454.86
+Fri 1 Jan, 6:34 pm
+BTC 49492.93
 
 DECISION
 BTC BUY cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48989.97
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.58: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 55: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.95 loss
+MFI 55: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.33 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 5 of 6 BUY
 5 min lines: BUY
-RSI 55: BUY
+RSI 59: BUY
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since 5:30 pm
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $455 away
-TP 2: 48500.00, round number, $955 away
+TP 1: 49000.00, round number, $493 away
+TP 2: 48500.00, round number, $993 away
 
 If you BUY
-TP 1: 49664.74, today's high, $210 away
-TP 2: 50000.00, round number, $545 away
+TP 1: 49664.74, today's high, $172 away
+TP 2: 50000.00, round number, $507 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: BUY from 6:15 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 10:34,49419.42,49430.85,49410.07,49422.76,62
 1min,2027.01.01 10:35,49421.79,49442.50,49417.67,49437.75,69
 1min,2027.01.01 10:36,49437.27,49442.31,49424.98,49432.71,67
 1min,2027.01.01 10:37,49433.16,49440.71,49433.03,49440.16,53
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 13:30,49437.39,49470.40,49427.90,49446.02,102
 1min,2027.01.01 13:31,49444.05,49465.51,49439.87,49456.55,77
 1min,2027.01.01 13:32,49456.54,49464.47,49435.39,49454.44,79
-1min,2027.01.01 13:33,49454.44,49454.88,49454.44,49454.86,3
+1min,2027.01.01 13:33,49454.44,49492.35,49454.44,49490.80,86
+1min,2027.01.01 13:34,49492.93,49492.93,49492.93,49492.93,1
