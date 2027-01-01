@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 2:14 am Maldives time
+Written Sat 2 Jan, 2:15 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 2:14 am
-BTC 48425.52
+Sat 2 Jan, 2:15 am
+BTC 48369.86
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,7 +19,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.23: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $7.35 profit
+MFI 48: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $7.90 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -39,7 +39,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 28: SELL
+RSI 24: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -47,12 +47,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 48263.93, today's low, $162 away
-TP 2: 48000.00, round number, $426 away
+TP 1: 48263.93, today's low, $106 away
+TP 2: 48000.00, round number, $370 away
 
 If you BUY
-TP 1: 48500.00, round number, $74 away
-TP 2: 49000.00, round number, $574 away
+TP 1: 48500.00, round number, $130 away
+TP 2: 49000.00, round number, $630 away
 
 Today: 48263.93 to 49111.37, moved $847
 
@@ -61,7 +61,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 18:15,49001.82,49031.46,48986.65,49019.67,157
 1min,2027.01.01 18:16,49019.99,49019.99,48991.90,49010.99,81
 1min,2027.01.01 18:17,49010.97,49013.04,48976.26,49002.35,96
 1min,2027.01.01 18:18,49001.78,49014.25,48991.62,49004.15,77
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 21:11,48327.54,48372.00,48302.73,48355.43,246
 1min,2027.01.01 21:12,48357.57,48367.11,48297.62,48322.57,197
 1min,2027.01.01 21:13,48322.06,48429.37,48307.03,48427.27,255
-1min,2027.01.01 21:14,48428.45,48434.97,48425.52,48425.52,7
+1min,2027.01.01 21:14,48428.45,48438.17,48339.39,48370.08,172
+1min,2027.01.01 21:15,48370.39,48381.70,48369.86,48369.86,8
