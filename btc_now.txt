@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 7:53 pm Maldives time
+Written Fri 1 Jan, 7:54 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 7:53 pm
-BTC 48874.22
+Fri 1 Jan, 7:54 pm
+BTC 48866.90
 
 DECISION
 WAIT for the next BTC cross.
@@ -18,7 +18,7 @@ Lower band 49010.36
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.35: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 53: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.86 profit
+MFI 53: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.93 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -38,7 +38,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 31: SELL
+RSI 30: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 7:15 pm
@@ -46,12 +46,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 48548.22, today's low, $326 away
-TP 2: 48147.21, yesterday's low, $727 away
+TP 1: 48548.22, today's low, $319 away
+TP 2: 48147.21, yesterday's low, $720 away
 
 If you BUY
-TP 1: 49000.00, round number, $126 away
-TP 2: 49500.00, round number, $626 away
+TP 1: 49000.00, round number, $133 away
+TP 2: 49500.00, round number, $633 away
 
 Today: 48548.22 to 49664.74, moved $1117
 
@@ -60,7 +60,6 @@ Last cross: SELL from 7:15 pm, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 11:54,49432.90,49432.93,49410.57,49420.40,77
 1min,2027.01.01 11:55,49420.39,49434.50,49419.84,49430.32,58
 1min,2027.01.01 11:56,49430.32,49430.32,49414.41,49425.21,61
 1min,2027.01.01 11:57,49425.14,49425.14,49381.77,49393.36,80
@@ -239,4 +238,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 14:50,48825.49,48860.89,48803.08,48855.75,135
 1min,2027.01.01 14:51,48859.70,48890.53,48858.03,48869.76,122
 1min,2027.01.01 14:52,48871.85,48901.82,48858.52,48891.71,124
-1min,2027.01.01 14:53,48892.95,48892.95,48874.22,48874.22,13
+1min,2027.01.01 14:53,48892.95,48892.95,48848.11,48869.51,97
+1min,2027.01.01 14:54,48868.36,48868.36,48866.90,48866.90,2
