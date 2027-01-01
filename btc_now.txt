@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 4:03 am Maldives time
+Written Sat 2 Jan, 4:04 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 4:03 am
-BTC 47455.38
+Sat 2 Jan, 4:04 am
+BTC 47413.26
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.11: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 30: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $17.05 profit
+MFI 30: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $17.47 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -36,7 +36,7 @@ Last 5 days: SELL
 
 Small signs, 5 of 6 SELL
 5 min lines: SELL
-RSI 32: SELL
+RSI 31: SELL
 MACD: BUY
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -44,12 +44,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 47072.79, today's low, $383 away
-TP 2: 47000.00, round number, $455 away
+TP 1: 47072.79, today's low, $340 away
+TP 2: 47000.00, round number, $413 away
 
 If you BUY
-TP 1: 48000.00, round number, $545 away
-TP 2: 48548.22, yesterday's low, $1093 away
+TP 1: 47500.00, round number, $87 away
+TP 2: 48000.00, round number, $587 away
 
 Today: 47072.79 to 49111.37, moved $2039
 
@@ -58,7 +58,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 20:04,49070.99,49071.99,49050.43,49051.13,59
 1min,2027.01.01 20:05,49048.97,49061.86,49048.97,49049.40,61
 1min,2027.01.01 20:06,49049.82,49069.84,49046.15,49066.34,69
 1min,2027.01.01 20:07,49064.54,49066.30,49055.86,49060.80,59
@@ -237,4 +236,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 23:00,47524.74,47552.31,47436.51,47457.14,259
 1min,2027.01.01 23:01,47454.83,47472.62,47395.27,47404.86,177
 1min,2027.01.01 23:02,47404.07,47464.48,47393.83,47446.84,241
-1min,2027.01.01 23:03,47447.80,47455.38,47446.48,47455.38,7
+1min,2027.01.01 23:03,47447.80,47471.42,47397.53,47405.96,197
+1min,2027.01.01 23:04,47407.86,47417.33,47407.86,47413.26,11
