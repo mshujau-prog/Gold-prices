@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 2:52 am Maldives time
+Written Sat 2 Jan, 2:53 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 2:52 am
-BTC 47565.01
+Sat 2 Jan, 2:53 am
+BTC 47637.65
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,7 +19,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 41: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $15.95 profit
+MFI 41: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $15.22 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -39,7 +39,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 23: SELL
+RSI 26: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -47,12 +47,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $65 away
-TP 2: 47382.31, today's low, $183 away
+TP 1: 47500.00, round number, $138 away
+TP 2: 47382.31, today's low, $255 away
 
 If you BUY
-TP 1: 48000.00, round number, $435 away
-TP 2: 48500.00, round number, $935 away
+TP 1: 48000.00, round number, $362 away
+TP 2: 48500.00, round number, $862 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -61,7 +61,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 18:53,49050.57,49052.74,48997.72,48997.72,72
 1min,2027.01.01 18:54,48997.72,49002.51,48977.25,48979.68,74
 1min,2027.01.01 18:55,48979.89,49006.90,48979.89,48999.95,68
 1min,2027.01.01 18:56,49000.03,49004.19,48982.35,48987.66,75
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 21:49,47542.13,47567.12,47530.56,47547.41,181
 1min,2027.01.01 21:50,47544.86,47604.90,47506.80,47532.19,250
 1min,2027.01.01 21:51,47531.07,47580.38,47518.60,47557.92,185
-1min,2027.01.01 21:52,47562.92,47565.01,47562.92,47565.01,2
+1min,2027.01.01 21:52,47562.92,47661.09,47557.36,47635.61,202
+1min,2027.01.01 21:53,47637.65,47637.65,47637.65,47637.65,1
