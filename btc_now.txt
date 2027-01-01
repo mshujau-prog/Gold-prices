@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 8:22 pm Maldives time
+Written Fri 1 Jan, 8:23 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 8:22 pm
-BTC 49031.26
+Fri 1 Jan, 8:23 pm
+BTC 49031.10
 
 DECISION
 WAIT for the next BTC cross.
@@ -54,7 +54,7 @@ TP 2: 48147.21, yesterday's low, $884 away
 
 If you BUY
 TP 1: 49500.00, round number, $469 away
-TP 2: 49664.74, today's high, $633 away
+TP 2: 49664.74, today's high, $634 away
 
 Today: 48548.22 to 49664.74, moved $1117
 
@@ -242,4 +242,4 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 15:19,49027.25,49047.94,48986.40,49045.15,113
 1min,2027.01.01 15:20,49045.57,49139.25,49045.57,49083.27,266
 1min,2027.01.01 15:21,49093.24,49098.13,49022.34,49032.21,120
-1min,2027.01.01 15:22,49031.26,49031.26,49031.26,49031.26,1
+1min,2027.01.01 15:22,49031.26,49064.49,49024.40,49031.10,92
