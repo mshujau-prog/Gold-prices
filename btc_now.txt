@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 6:45 pm Maldives time
+Written Fri 1 Jan, 6:46 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 6:45 pm
-BTC 49496.11
+Fri 1 Jan, 6:46 pm
+BTC 49512.11
 
 DECISION
 BTC BUY cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48989.97
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.59: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 55: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.36 loss
+MFI 55: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.52 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 BUY
 5 min lines: BUY
-RSI 59: BUY
+RSI 61: BUY
 MACD: BUY
 Parabolic: BUY
 15 min: BUY, since 6:45 pm
@@ -49,12 +49,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $496 away
-TP 2: 48500.00, round number, $996 away
+TP 1: 49000.00, round number, $512 away
+TP 2: 48147.21, yesterday's low, $1365 away
 
 If you BUY
-TP 1: 49664.74, today's high, $169 away
-TP 2: 50000.00, round number, $504 away
+TP 1: 49664.74, today's high, $153 away
+TP 2: 50000.00, round number, $488 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,8 +63,6 @@ Last cross: BUY from 6:15 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 10:45,49458.66,49469.45,49452.39,49452.39,71
-1min,2027.01.01 10:46,49453.70,49458.22,49445.29,49446.50,51
 1min,2027.01.01 10:47,49443.99,49474.35,49427.58,49460.93,91
 1min,2027.01.01 10:48,49462.36,49477.22,49454.50,49466.18,68
 1min,2027.01.01 10:49,49465.46,49474.11,49452.08,49455.98,61
@@ -243,3 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 13:42,49501.92,49506.44,49479.05,49487.01,76
 1min,2027.01.01 13:43,49488.25,49501.33,49484.94,49501.33,57
 1min,2027.01.01 13:44,49500.91,49504.82,49491.57,49496.11,64
+1min,2027.01.01 13:45,49496.13,49515.96,49492.47,49511.29,70
+1min,2027.01.01 13:46,49512.11,49512.11,49512.11,49512.11,1
