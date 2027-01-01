@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 3:43 am Maldives time
+Written Sat 2 Jan, 3:44 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 3:43 am
-BTC 47139.02
+Sat 2 Jan, 3:44 am
+BTC 47400.24
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.15: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 35: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.21 profit
+MFI 35: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $17.60 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -37,7 +37,7 @@ Last 5 days: BUY
 
 Small signs, 5 of 6 SELL
 5 min lines: SELL
-RSI 24: SELL
+RSI 28: SELL
 MACD: BUY
 Parabolic: SELL
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -45,21 +45,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $139 away
-TP 2: 46500.00, round number, $639 away
+TP 1: 47072.79, today's low, $327 away
+TP 2: 47000.00, round number, $400 away
 
 If you BUY
-TP 1: 47500.00, round number, $361 away
-TP 2: 48000.00, round number, $861 away
+TP 1: 47500.00, round number, $100 away
+TP 2: 48000.00, round number, $600 away
 
-Today: 47132.04 to 49111.37, moved $1979
+Today: 47072.79 to 49111.37, moved $2039
 
 Last cross: SELL from 1:25 am, target reached
 
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 19:44,49081.08,49089.89,49073.36,49073.36,64
 1min,2027.01.01 19:45,49074.69,49093.81,49051.35,49057.20,75
 1min,2027.01.01 19:46,49057.21,49076.41,49054.92,49070.56,67
 1min,2027.01.01 19:47,49071.12,49073.40,49064.85,49070.69,59
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 22:40,47782.17,47795.68,47669.98,47682.30,149
 1min,2027.01.01 22:41,47682.42,47704.43,47665.44,47677.97,81
 1min,2027.01.01 22:42,47676.19,47679.03,47152.21,47259.69,593
-1min,2027.01.01 22:43,47261.29,47266.39,47132.04,47139.02,95
+1min,2027.01.01 22:43,47261.29,47428.99,47072.79,47396.13,772
+1min,2027.01.01 22:44,47392.91,47400.24,47379.97,47400.24,9
