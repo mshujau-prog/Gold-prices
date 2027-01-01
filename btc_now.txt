@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 7:37 pm Maldives time
+Written Fri 1 Jan, 7:38 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 7:37 pm
-BTC 48767.96
+Fri 1 Jan, 7:38 pm
+BTC 48815.10
 
 DECISION
 WAIT for the next BTC cross.
@@ -18,7 +18,7 @@ Lower band 49010.36
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.35: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 55: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.92 profit
+MFI 55: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $3.45 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -38,7 +38,7 @@ Last 5 days: BUY
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 17: SELL
+RSI 21: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 7:15 pm
@@ -46,12 +46,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 48548.22, today's low, $220 away
-TP 2: 48147.21, yesterday's low, $621 away
+TP 1: 48548.22, today's low, $267 away
+TP 2: 48147.21, yesterday's low, $668 away
 
 If you BUY
-TP 1: 49000.00, round number, $232 away
-TP 2: 49500.00, round number, $732 away
+TP 1: 49000.00, round number, $185 away
+TP 2: 49500.00, round number, $685 away
 
 Today: 48548.22 to 49664.74, moved $1117
 
@@ -60,7 +60,6 @@ Last cross: SELL from 7:15 pm, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 11:38,49465.72,49471.25,49458.70,49468.55,63
 1min,2027.01.01 11:39,49468.38,49472.51,49436.22,49451.37,76
 1min,2027.01.01 11:40,49451.39,49468.01,49450.16,49468.01,65
 1min,2027.01.01 11:41,49466.31,49479.70,49463.84,49469.16,61
@@ -239,4 +238,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 14:34,48927.24,48930.13,48548.22,48730.07,899
 1min,2027.01.01 14:35,48731.85,48801.03,48643.74,48763.18,843
 1min,2027.01.01 14:36,48764.02,48816.17,48709.26,48757.51,397
-1min,2027.01.01 14:37,48759.85,48767.96,48759.85,48767.96,10
+1min,2027.01.01 14:37,48759.85,48832.49,48743.83,48816.77,319
+1min,2027.01.01 14:38,48813.18,48815.10,48806.25,48815.10,8
