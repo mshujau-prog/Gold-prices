@@ -1,8 +1,8 @@
-Written Fri 1 Jan, 5:37 pm Maldives time
+Written Fri 1 Jan, 5:38 pm Maldives time
 
 BTC MARKET CHECK
-Fri 1 Jan, 5:37 pm
-BTC 49378.64
+Fri 1 Jan, 5:38 pm
+BTC 49380.93
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -21,7 +21,7 @@ Lower band 48970.47
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.53: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.19 loss
+MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $2.21 loss
 
 RANGE SIGNAL, 4 hour
 Next check: 9:00 pm
@@ -41,7 +41,7 @@ Last 5 days: BUY
 
 Small signs, 5 of 6 SELL
 5 min lines: SELL
-RSI 41: SELL
+RSI 42: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 5:30 pm
@@ -49,12 +49,12 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 49000.00, round number, $379 away
-TP 2: 48500.00, round number, $879 away
+TP 1: 49000.00, round number, $381 away
+TP 2: 48500.00, round number, $881 away
 
 If you BUY
-TP 1: 49500.00, round number, $121 away
-TP 2: 49664.74, today's high, $286 away
+TP 1: 49500.00, round number, $119 away
+TP 2: 49664.74, today's high, $284 away
 
 Today: 48999.03 to 49664.74, moved $666
 
@@ -63,7 +63,6 @@ Last cross: SELL from 4:45 pm, still open, +$0.00
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 09:38,49465.09,49487.87,49457.29,49479.17,75
 1min,2027.01.01 09:39,49479.16,49484.10,49464.29,49466.74,71
 1min,2027.01.01 09:40,49463.80,49466.95,49457.06,49461.17,61
 1min,2027.01.01 09:41,49461.13,49475.22,49446.26,49448.71,73
@@ -242,4 +241,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 12:34,49362.72,49379.69,49362.72,49379.69,68
 1min,2027.01.01 12:35,49377.98,49384.76,49356.53,49361.19,68
 1min,2027.01.01 12:36,49361.42,49381.97,49361.08,49378.48,55
-1min,2027.01.01 12:37,49378.75,49378.75,49378.64,49378.64,2
+1min,2027.01.01 12:37,49378.75,49383.26,49373.26,49380.69,58
+1min,2027.01.01 12:38,49380.93,49380.93,49380.93,49380.93,1
