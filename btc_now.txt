@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 3:32 am Maldives time
+Written Sat 2 Jan, 3:33 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 3:32 am
-BTC 47684.25
+Sat 2 Jan, 3:33 am
+BTC 47718.44
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $14.76 profit
+MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $14.42 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -37,7 +37,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 34: SELL
+RSI 35: SELL
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -45,12 +45,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $184 away
-TP 2: 47382.31, today's low, $302 away
+TP 1: 47500.00, round number, $218 away
+TP 2: 47382.31, today's low, $336 away
 
 If you BUY
-TP 1: 48000.00, round number, $316 away
-TP 2: 48500.00, round number, $816 away
+TP 1: 48000.00, round number, $282 away
+TP 2: 48500.00, round number, $782 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -59,7 +59,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 19:33,49106.25,49108.20,49093.80,49100.56,66
 1min,2027.01.01 19:34,49100.57,49111.37,49090.14,49091.73,67
 1min,2027.01.01 19:35,49092.55,49097.85,49060.69,49060.99,77
 1min,2027.01.01 19:36,49060.75,49081.75,49059.35,49071.60,64
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 22:29,47846.87,47846.87,47808.82,47819.23,90
 1min,2027.01.01 22:30,47818.96,47819.55,47726.77,47743.10,165
 1min,2027.01.01 22:31,47741.46,47742.88,47674.64,47678.87,138
-1min,2027.01.01 22:32,47676.41,47684.25,47673.81,47684.25,9
+1min,2027.01.01 22:32,47676.41,47732.43,47670.31,47719.38,122
+1min,2027.01.01 22:33,47718.19,47718.44,47718.19,47718.44,2
