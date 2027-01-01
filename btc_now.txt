@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 3:30 am Maldives time
+Written Sat 2 Jan, 3:31 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 3:30 am
-BTC 47819.55
+Sat 2 Jan, 3:31 am
+BTC 47742.06
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,7 +17,7 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.16: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $13.41 profit
+MFI 36: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $14.18 profit
 
 RANGE SIGNAL, 4 hour
 Next check: 5:00 am
@@ -37,7 +37,7 @@ Last 5 days: BUY
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 38: SELL
+RSI 36: SELL
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since Fri 1 Jan, 11:15 pm
@@ -45,12 +45,12 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47500.00, round number, $320 away
-TP 2: 47382.31, today's low, $437 away
+TP 1: 47500.00, round number, $242 away
+TP 2: 47382.31, today's low, $360 away
 
 If you BUY
-TP 1: 48000.00, round number, $180 away
-TP 2: 48500.00, round number, $680 away
+TP 1: 48000.00, round number, $258 away
+TP 2: 48500.00, round number, $758 away
 
 Today: 47382.31 to 49111.37, moved $1729
 
@@ -59,7 +59,6 @@ Last cross: SELL from 1:25 am, target reached
 Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 2 days
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 19:31,49080.58,49105.24,49057.67,49089.97,82
 1min,2027.01.01 19:32,49089.97,49111.07,49072.53,49107.36,74
 1min,2027.01.01 19:33,49106.25,49108.20,49093.80,49100.56,66
 1min,2027.01.01 19:34,49100.57,49111.37,49090.14,49091.73,67
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.01 22:27,47787.81,47840.70,47770.86,47818.59,113
 1min,2027.01.01 22:28,47818.24,47849.40,47813.43,47847.00,83
 1min,2027.01.01 22:29,47846.87,47846.87,47808.82,47819.23,90
-1min,2027.01.01 22:30,47818.96,47819.55,47818.96,47819.55,3
+1min,2027.01.01 22:30,47818.96,47819.55,47726.77,47743.10,165
+1min,2027.01.01 22:31,47741.46,47742.06,47741.46,47742.06,2
