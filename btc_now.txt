@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 5:15 pm Maldives time
+Written Sat 2 Jan, 5:16 pm Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 5:15 pm
-BTC 47140.50
+Sat 2 Jan, 5:16 pm
+BTC 47139.92
 
 DECISION
 BTC BUY cross just started.
@@ -61,10 +61,9 @@ Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: BUY from 5:15 pm, still open, +$0.00
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 34h 50m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 34h 49m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 09:16,46936.04,46972.92,46929.24,46957.19,99
 1min,2027.01.02 09:17,46955.94,46970.39,46945.43,46964.02,100
 1min,2027.01.02 09:18,46964.32,46983.06,46950.41,46962.65,100
 1min,2027.01.02 09:19,46965.81,46981.40,46950.82,46953.54,88
@@ -243,4 +242,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 12:12,47123.46,47175.23,47123.46,47174.33,90
 1min,2027.01.02 12:13,47177.75,47188.28,47152.23,47153.24,107
 1min,2027.01.02 12:14,47153.81,47157.96,47138.90,47138.90,71
-1min,2027.01.02 12:15,47141.55,47141.55,47135.95,47140.50,9
+1min,2027.01.02 12:15,47141.55,47158.76,47134.33,47141.38,84
+1min,2027.01.02 12:16,47141.82,47141.82,47139.92,47139.92,2
