@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 5:16 am Maldives time
+Written Sat 2 Jan, 5:17 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 5:16 am
-BTC 46857.35
+Sat 2 Jan, 5:17 am
+BTC 46845.69
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,14 +17,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.09: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 22: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $23.03 profit
+MFI 22: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $23.14 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $4.68 profit
+Now about $4.80 profit
 
 SIDE NOW
 SELL side, STRONG
@@ -45,21 +45,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 46632.20, today's low, $225 away
-TP 2: 46500.00, round number, $357 away
+TP 1: 46632.20, today's low, $213 away
+TP 2: 46500.00, round number, $346 away
 
 If you BUY
-TP 1: 47000.00, round number, $143 away
-TP 2: 47500.00, round number, $643 away
+TP 1: 47000.00, round number, $154 away
+TP 2: 47500.00, round number, $654 away
 
 Today: 46632.20 to 49111.37, moved $2479
 
 Last cross: SELL from 1:25 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 49m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 48m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 21:17,48322.62,48324.65,47972.75,48038.27,635
 1min,2027.01.01 21:18,48039.82,48046.85,47802.99,47871.81,1160
 1min,2027.01.01 21:19,47868.33,47944.39,47815.75,47909.40,723
 1min,2027.01.01 21:20,47908.88,48002.79,47886.87,47933.90,512
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 00:13,47020.04,47028.68,46649.60,46693.58,1490
 1min,2027.01.02 00:14,46697.72,46869.69,46632.20,46860.34,763
 1min,2027.01.02 00:15,46859.58,46920.59,46820.79,46857.44,415
-1min,2027.01.02 00:16,46854.72,46873.45,46854.72,46857.35,11
+1min,2027.01.02 00:16,46854.72,46925.22,46828.91,46861.24,331
+1min,2027.01.02 00:17,46853.22,46855.57,46845.02,46845.69,11
