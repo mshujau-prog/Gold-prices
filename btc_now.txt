@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 12:59 pm Maldives time
+Written Sat 2 Jan, 1:00 pm Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 12:59 pm
-BTC 46727.96
+Sat 2 Jan, 1:00 pm
+BTC 46711.57
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -12,24 +12,24 @@ Target 46606.24
 Not the golden rule. Demo only.
 
 BOLLINGER, 1 hour
-No signal now. Next candle closes at 1:00 pm
-BUY if it closes below about 46100.77
-SELL if it closes above about 50168.17
-Upper band 50168.17
-Middle line 48134.47
-Lower band 46100.77
+No signal now. Next candle closes at 2:00 pm
+BUY if it closes below about 45967.05
+SELL if it closes above about 50033.98
+Upper band 50033.98
+Middle line 48000.52
+Lower band 45967.05
 Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
-DeMarker 0.03: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 22: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $24.32 profit
+DeMarker 0.04: no trade now. Last: SELL from 11:00 am, $4.91 loss
+MFI 23: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $24.49 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $5.97 profit
+Now about $6.14 profit
 
 SIDE NOW
 SELL side, STRONG
@@ -42,7 +42,7 @@ Last 5 days: SELL
 
 Small signs, 6 of 6 SELL
 5 min lines: SELL
-RSI 36: SELL
+RSI 35: SELL
 MACD: SELL
 Parabolic: SELL
 15 min: SELL, since 10:00 am
@@ -50,21 +50,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 46500.00, round number, $228 away
-TP 2: 46334.72, today's low, $393 away
+TP 1: 46500.00, round number, $212 away
+TP 2: 46334.72, today's low, $377 away
 
 If you BUY
-TP 1: 47000.00, round number, $272 away
-TP 2: 47500.00, round number, $772 away
+TP 1: 47000.00, round number, $288 away
+TP 2: 47500.00, round number, $788 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 12:40 pm, still open, +$0.00
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 39h 06m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 39h 05m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 05:00,46935.01,46946.51,46873.90,46912.03,135
 1min,2027.01.02 05:01,46912.57,46929.75,46857.12,46878.28,138
 1min,2027.01.02 05:02,46877.59,46914.13,46874.18,46882.19,99
 1min,2027.01.02 05:03,46882.04,46937.00,46882.04,46937.00,104
@@ -243,4 +242,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 07:56,46756.69,46770.04,46720.63,46721.02,104
 1min,2027.01.02 07:57,46721.86,46733.28,46706.74,46726.23,95
 1min,2027.01.02 07:58,46726.30,46732.02,46704.23,46723.42,107
-1min,2027.01.02 07:59,46725.86,46728.22,46725.86,46727.96,3
+1min,2027.01.02 07:59,46725.86,46743.06,46724.12,46728.85,76
+1min,2027.01.02 08:00,46728.04,46728.79,46711.57,46711.57,16
