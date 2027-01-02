@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 10:22 am Maldives time
+Written Sat 2 Jan, 10:23 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 10:22 am
-BTC 46928.03
+Sat 2 Jan, 10:23 am
+BTC 46935.17
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,14 +19,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.09: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 28: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $22.32 profit
+MFI 28: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $22.25 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $3.97 profit
+Now about $3.90 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -47,22 +47,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 46500.00, round number, $428 away
-TP 2: 46334.72, today's low, $593 away
+TP 1: 46500.00, round number, $435 away
+TP 2: 46334.72, today's low, $600 away
 
 If you BUY
-TP 1: 47000.00, round number, $72 away
-TP 2: 47500.00, round number, $572 away
+TP 1: 47000.00, round number, $65 away
+TP 2: 47500.00, round number, $565 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 9:10 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 41h 43m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 41h 42m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 02:22,47263.89,47268.79,47247.33,47260.74,85
-1min,2027.01.02 02:23,47263.02,47275.67,47246.51,47275.67,90
 1min,2027.01.02 02:24,47272.15,47285.57,47259.23,47268.94,80
 1min,2027.01.02 02:25,47267.92,47267.92,47169.02,47171.12,112
 1min,2027.01.02 02:26,47167.34,47168.46,47122.85,47162.21,160
@@ -241,3 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 05:19,46939.51,46986.93,46938.12,46974.40,86
 1min,2027.01.02 05:20,46974.06,46980.25,46937.91,46940.48,93
 1min,2027.01.02 05:21,46940.49,46947.95,46916.82,46928.03,92
+1min,2027.01.02 05:22,46927.45,46955.32,46913.20,46935.64,94
+1min,2027.01.02 05:23,46935.17,46935.17,46935.17,46935.17,1
