@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 5:11 am Maldives time
+Written Sat 2 Jan, 5:12 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 5:11 am
-BTC 47092.74
+Sat 2 Jan, 5:12 am
+BTC 47088.51
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,14 +17,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.10: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 23: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.67 profit
+MFI 23: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.72 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $2.33 profit
+Now about $2.37 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -45,21 +45,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $93 away
-TP 2: 46500.00, round number, $593 away
+TP 1: 47000.00, round number, $89 away
+TP 2: 46500.00, round number, $589 away
 
 If you BUY
-TP 1: 47500.00, round number, $407 away
-TP 2: 48000.00, round number, $907 away
+TP 1: 47500.00, round number, $411 away
+TP 2: 48000.00, round number, $911 away
 
 Today: 46958.48 to 49111.37, moved $2153
 
 Last cross: SELL from 1:25 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 54m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 53m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 21:12,48357.57,48367.11,48297.62,48322.57,197
 1min,2027.01.01 21:13,48322.06,48429.37,48307.03,48427.27,255
 1min,2027.01.01 21:14,48428.45,48438.17,48339.39,48370.08,172
 1min,2027.01.01 21:15,48370.39,48421.00,48332.22,48338.93,219
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 00:08,47181.46,47181.46,47127.39,47159.26,138
 1min,2027.01.02 00:09,47162.87,47173.71,47093.48,47137.72,175
 1min,2027.01.02 00:10,47136.68,47143.57,47029.85,47079.35,194
-1min,2027.01.02 00:11,47080.21,47092.74,47080.21,47092.74,10
+1min,2027.01.02 00:11,47080.21,47144.60,47063.89,47081.89,203
+1min,2027.01.02 00:12,47081.76,47088.51,47081.50,47088.51,3
