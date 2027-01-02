@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 4:51 pm Maldives time
+Written Sat 2 Jan, 4:52 pm Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 4:51 pm
-BTC 47086.40
+Sat 2 Jan, 4:52 pm
+BTC 47087.59
 
 DECISION
 BTC SELL cross just started.
@@ -22,14 +22,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.20: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 45: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.74 profit
+MFI 45: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.73 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $2.39 profit
+Now about $2.38 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -50,21 +50,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $86 away
-TP 2: 46500.00, round number, $586 away
+TP 1: 47000.00, round number, $88 away
+TP 2: 46500.00, round number, $588 away
 
 If you BUY
-TP 1: 47500.00, round number, $414 away
-TP 2: 48000.00, round number, $914 away
+TP 1: 47500.00, round number, $412 away
+TP 2: 48000.00, round number, $912 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 4:50 pm, still open, +$0.00
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 35h 14m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 35h 13m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 08:52,46767.10,46793.09,46767.10,46789.16,77
 1min,2027.01.02 08:53,46787.95,46811.13,46779.68,46792.19,84
 1min,2027.01.02 08:54,46792.46,46820.37,46790.52,46804.22,83
 1min,2027.01.02 08:55,46803.07,46860.64,46798.67,46836.19,103
@@ -243,4 +242,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 11:48,47096.47,47100.54,47084.25,47092.58,69
 1min,2027.01.02 11:49,47092.46,47096.11,47072.38,47080.28,86
 1min,2027.01.02 11:50,47079.35,47088.10,47076.63,47086.90,62
-1min,2027.01.02 11:51,47086.40,47086.40,47086.40,47086.40,1
+1min,2027.01.02 11:51,47086.40,47092.69,47078.62,47086.79,75
+1min,2027.01.02 11:52,47087.59,47087.59,47087.59,47087.59,1
