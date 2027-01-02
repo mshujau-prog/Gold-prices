@@ -1,11 +1,14 @@
-Written Sat 2 Jan, 5:24 pm Maldives time
+Written Sat 2 Jan, 5:25 pm Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 5:24 pm
-BTC 47130.74
+Sat 2 Jan, 5:25 pm
+BTC 47142.56
 
 DECISION
-WAIT for the next BTC cross.
+BTC BUY cross just started.
+Entry 47139.99
+SL 47093.94
+Target 47339.99
 Not the golden rule. Demo only.
 
 BOLLINGER, 1 hour
@@ -19,14 +22,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.23: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.29 profit
+MFI 49: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.18 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $1.95 profit
+Now about $1.83 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -39,7 +42,7 @@ Last 5 days: SELL
 
 Small signs, 4 of 6 BUY
 5 min lines: BUY
-RSI 55: BUY
+RSI 57: BUY
 MACD: SELL
 Parabolic: SELL
 15 min: BUY, since 2:30 pm
@@ -47,21 +50,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $131 away
-TP 2: 46500.00, round number, $631 away
+TP 1: 47000.00, round number, $143 away
+TP 2: 46500.00, round number, $643 away
 
 If you BUY
-TP 1: 47500.00, round number, $369 away
-TP 2: 48000.00, round number, $869 away
+TP 1: 47500.00, round number, $357 away
+TP 2: 48000.00, round number, $857 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
-Last cross: SELL from 5:20 pm, closed, lines touched
+Last cross: BUY from 5:25 pm, still open, +$0.00
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 34h 41m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 34h 40m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 09:25,46912.46,46913.88,46885.78,46897.16,75
 1min,2027.01.02 09:26,46893.77,46915.67,46884.15,46915.67,87
 1min,2027.01.02 09:27,46913.10,46944.14,46913.10,46931.36,76
 1min,2027.01.02 09:28,46930.86,46969.25,46930.72,46960.04,82
@@ -240,4 +242,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 12:21,47095.42,47111.12,47090.48,47111.12,70
 1min,2027.01.02 12:22,47110.55,47140.92,47110.55,47138.42,72
 1min,2027.01.02 12:23,47137.07,47146.12,47124.49,47130.39,71
-1min,2027.01.02 12:24,47130.74,47130.74,47130.74,47130.74,1
+1min,2027.01.02 12:24,47130.74,47145.84,47128.75,47140.38,64
+1min,2027.01.02 12:25,47139.99,47142.56,47139.99,47142.56,4
