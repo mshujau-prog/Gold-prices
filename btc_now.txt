@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 5:20 am Maldives time
+Written Sat 2 Jan, 5:21 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 5:20 am
-BTC 46850.54
+Sat 2 Jan, 5:21 am
+BTC 46846.92
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,14 +17,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.09: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 22: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $23.10 profit
+MFI 22: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $23.13 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $4.75 profit
+Now about $4.78 profit
 
 SIDE NOW
 SELL side, STRONG
@@ -45,21 +45,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 46632.20, today's low, $218 away
-TP 2: 46500.00, round number, $351 away
+TP 1: 46632.20, today's low, $215 away
+TP 2: 46500.00, round number, $347 away
 
 If you BUY
-TP 1: 47000.00, round number, $149 away
-TP 2: 47500.00, round number, $649 away
+TP 1: 47000.00, round number, $153 away
+TP 2: 47500.00, round number, $653 away
 
 Today: 46632.20 to 49111.37, moved $2479
 
 Last cross: SELL from 1:25 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 45m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 44m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 21:21,47930.06,48060.72,47930.06,48032.74,335
 1min,2027.01.01 21:22,48033.00,48071.57,47959.34,48007.10,268
 1min,2027.01.01 21:23,48008.89,48008.89,47868.07,47873.49,293
 1min,2027.01.01 21:24,47874.97,47920.39,47703.44,47713.36,401
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 00:17,46853.22,46892.92,46828.16,46874.72,307
 1min,2027.01.02 00:18,46874.33,46896.56,46842.43,46849.94,225
 1min,2027.01.02 00:19,46849.88,46878.24,46795.02,46861.67,273
-1min,2027.01.02 00:20,46861.89,46861.89,46850.54,46850.54,4
+1min,2027.01.02 00:20,46861.89,46862.31,46762.24,46838.99,265
+1min,2027.01.02 00:21,46840.98,46846.92,46840.98,46846.92,6
