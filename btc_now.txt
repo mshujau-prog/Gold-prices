@@ -1,11 +1,14 @@
-Written Sat 2 Jan, 11:24 am Maldives time
+Written Sat 2 Jan, 11:25 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 11:24 am
-BTC 46906.27
+Sat 2 Jan, 11:25 am
+BTC 46906.49
 
 DECISION
-WAIT for the next BTC cross.
+BTC BUY cross just started.
+Entry 46906.49
+SL 46869.73
+Target 47106.49
 Not the golden rule. Demo only.
 
 BOLLINGER, 1 hour
@@ -56,12 +59,11 @@ TP 2: 47500.00, round number, $594 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
-Last cross: SELL from 9:10 am, target reached
+Last cross: BUY from 11:25 am, still open, +$0.00
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 40h 41m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 40h 40m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 03:25,47175.23,47203.95,47175.23,47203.93,106
 1min,2027.01.02 03:26,47205.52,47244.78,47204.40,47242.04,96
 1min,2027.01.02 03:27,47241.77,47286.04,47236.01,47258.80,98
 1min,2027.01.02 03:28,47258.80,47268.55,47241.81,47261.42,90
@@ -240,4 +242,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 06:21,46868.16,46923.99,46861.97,46923.52,99
 1min,2027.01.02 06:22,46924.06,46934.39,46901.33,46912.84,119
 1min,2027.01.02 06:23,46913.64,46921.55,46904.44,46910.30,81
-1min,2027.01.02 06:24,46907.41,46907.41,46906.27,46906.27,2
+1min,2027.01.02 06:24,46907.41,46910.98,46892.53,46905.87,77
+1min,2027.01.02 06:25,46906.49,46906.49,46906.49,46906.49,1
