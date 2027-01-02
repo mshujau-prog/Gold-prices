@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 10:28 am Maldives time
+Written Sat 2 Jan, 10:29 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 10:28 am
-BTC 46747.86
+Sat 2 Jan, 10:29 am
+BTC 46744.32
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,14 +19,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.09: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 28: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $24.12 profit
+MFI 28: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $24.16 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $5.78 profit
+Now about $5.81 profit
 
 SIDE NOW
 SELL side, STRONG
@@ -47,21 +47,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 46500.00, round number, $248 away
-TP 2: 46334.72, today's low, $413 away
+TP 1: 46500.00, round number, $244 away
+TP 2: 46334.72, today's low, $410 away
 
 If you BUY
-TP 1: 47000.00, round number, $252 away
-TP 2: 47500.00, round number, $752 away
+TP 1: 47000.00, round number, $256 away
+TP 2: 47500.00, round number, $756 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 9:10 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 41h 37m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 41h 36m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 02:29,47149.81,47203.53,47149.77,47203.53,86
 1min,2027.01.02 02:30,47203.30,47251.65,47185.07,47189.75,145
 1min,2027.01.02 02:31,47188.36,47210.03,47181.33,47192.25,90
 1min,2027.01.02 02:32,47192.24,47208.86,47176.63,47189.91,81
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 05:25,46908.78,46916.22,46888.54,46888.54,93
 1min,2027.01.02 05:26,46890.48,46900.15,46843.03,46862.27,124
 1min,2027.01.02 05:27,46859.31,46859.64,46688.02,46750.57,560
-1min,2027.01.02 05:28,46752.96,46758.58,46744.52,46747.86,9
+1min,2027.01.02 05:28,46752.96,46778.22,46710.56,46764.62,386
+1min,2027.01.02 05:29,46759.43,46759.43,46744.32,46744.32,9
