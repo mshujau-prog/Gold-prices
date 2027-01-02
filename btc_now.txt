@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 7:42 am Maldives time
+Written Sat 2 Jan, 7:43 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 7:42 am
-BTC 47203.07
+Sat 2 Jan, 7:43 am
+BTC 47214.66
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,14 +19,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.09: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 30: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $19.57 profit
+MFI 30: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $19.45 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $1.22 profit
+Now about $1.11 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -47,22 +47,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $203 away
-TP 2: 46500.00, round number, $703 away
+TP 1: 47000.00, round number, $215 away
+TP 2: 46500.00, round number, $715 away
 
 If you BUY
-TP 1: 47500.00, round number, $297 away
-TP 2: 48000.00, round number, $797 away
+TP 1: 47500.00, round number, $285 away
+TP 2: 48000.00, round number, $785 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: BUY from 6:30 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 44h 23m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 44h 22m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 23:42,47233.32,47260.16,47229.96,47258.33,163
-1min,2027.01.01 23:43,47256.36,47274.52,47231.63,47269.12,116
 1min,2027.01.01 23:44,47270.98,47276.31,47237.51,47274.52,102
 1min,2027.01.01 23:45,47276.32,47277.13,47212.70,47220.79,140
 1min,2027.01.01 23:46,47220.73,47235.01,47189.46,47201.33,98
@@ -241,3 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 02:39,47247.30,47259.41,47223.93,47223.93,79
 1min,2027.01.02 02:40,47224.26,47242.14,47201.65,47215.24,85
 1min,2027.01.02 02:41,47214.04,47222.18,47193.99,47203.07,87
+1min,2027.01.02 02:42,47205.11,47238.73,47203.70,47213.86,92
+1min,2027.01.02 02:43,47214.66,47214.66,47214.66,47214.66,1
