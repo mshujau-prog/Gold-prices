@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 5:39 am Maldives time
+Written Sat 2 Jan, 5:40 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 5:39 am
-BTC 46635.18
+Sat 2 Jan, 5:40 am
+BTC 46613.57
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,14 +17,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.09: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 21: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $25.25 profit
+MFI 21: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $25.47 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $6.90 profit
+Now about $7.12 profit
 
 SIDE NOW
 SELL side, STRONG
@@ -45,22 +45,20 @@ Parabolic: SELL
 
 LEVELS
 If you SELL
-TP 1: 46500.00, round number, $135 away
-TP 2: 46334.72, today's low, $300 away
+TP 1: 46500.00, round number, $114 away
+TP 2: 46334.72, today's low, $279 away
 
 If you BUY
-TP 1: 47000.00, round number, $365 away
-TP 2: 47500.00, round number, $865 away
+TP 1: 47000.00, round number, $386 away
+TP 2: 47500.00, round number, $886 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 1:25 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 26m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 46h 25m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 21:39,47967.58,47984.26,47688.73,47742.94,523
-1min,2027.01.01 21:40,47743.80,47754.25,47382.31,47528.05,1333
 1min,2027.01.01 21:41,47530.00,47607.74,47412.29,47586.08,506
 1min,2027.01.01 21:42,47583.61,47641.75,47526.31,47578.49,356
 1min,2027.01.01 21:43,47580.04,47649.87,47534.20,47645.74,280
@@ -239,3 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 00:36,46642.37,46651.69,46547.92,46651.69,219
 1min,2027.01.02 00:37,46654.64,46700.61,46629.18,46695.40,199
 1min,2027.01.02 00:38,46697.68,46715.82,46632.33,46635.18,160
+1min,2027.01.02 00:39,46634.43,46658.59,46588.10,46605.52,200
+1min,2027.01.02 00:40,46605.60,46613.57,46605.60,46613.57,3
