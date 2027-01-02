@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 6:42 pm Maldives time
+Written Sat 2 Jan, 6:43 pm Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 6:42 pm
-BTC 47048.06
+Sat 2 Jan, 6:43 pm
+BTC 47053.51
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,14 +19,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.22: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 56: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $21.12 profit
+MFI 56: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $21.07 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $2.77 profit
+Now about $2.72 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -47,21 +47,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 46500.00, round number, $548 away
-TP 2: 46334.72, today's low, $713 away
+TP 1: 47000.00, round number, $54 away
+TP 2: 46500.00, round number, $554 away
 
 If you BUY
-TP 1: 47500.00, round number, $452 away
-TP 2: 48000.00, round number, $952 away
+TP 1: 47500.00, round number, $446 away
+TP 2: 48000.00, round number, $946 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 5:30 pm, closed, lines touched
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 33h 23m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 33h 22m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 10:43,47102.48,47115.79,47091.93,47103.76,79
 1min,2027.01.02 10:44,47103.76,47118.98,47078.05,47093.20,106
 1min,2027.01.02 10:45,47090.61,47109.86,47086.01,47109.23,85
 1min,2027.01.02 10:46,47108.33,47110.45,47080.44,47101.69,73
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 13:39,47053.93,47054.21,47008.88,47010.59,83
 1min,2027.01.02 13:40,47008.92,47026.40,47003.35,47024.95,72
 1min,2027.01.02 13:41,47030.38,47074.38,47030.38,47051.39,117
-1min,2027.01.02 13:42,47047.27,47048.06,47047.27,47048.06,2
+1min,2027.01.02 13:42,47047.27,47064.89,47039.65,47064.89,64
+1min,2027.01.02 13:43,47061.07,47061.70,47053.51,47053.51,5
