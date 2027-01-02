@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 4:07 pm Maldives time
+Written Sat 2 Jan, 4:08 pm Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 4:07 pm
-BTC 47140.08
+Sat 2 Jan, 4:08 pm
+BTC 47165.58
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,14 +19,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.20: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 43: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.20 profit
+MFI 43: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $19.95 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $1.85 profit
+Now about $1.60 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -37,28 +37,28 @@ Big trend
 Daily: SELL
 Last 5 days: SELL
 
-Small signs, 5 of 6 BUY
+Small signs, 6 of 6 BUY
 5 min lines: BUY
-RSI 64: BUY
-MACD: SELL
+RSI 66: BUY
+MACD: BUY
 Parabolic: BUY
 15 min: BUY, since 2:30 pm
 30 min: BUY, since 3:30 pm
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $140 away
-TP 2: 46500.00, round number, $640 away
+TP 1: 47000.00, round number, $166 away
+TP 2: 46500.00, round number, $666 away
 
 If you BUY
-TP 1: 47500.00, round number, $360 away
-TP 2: 48000.00, round number, $860 away
+TP 1: 47500.00, round number, $334 away
+TP 2: 48000.00, round number, $834 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: BUY from 2:00 pm, closed, lines touched
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 35h 58m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 35h 57m
 
 candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 08:08,46913.10,46967.41,46904.81,46921.17,136
@@ -240,4 +240,4 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 11:04,47118.89,47131.06,47112.87,47128.56,84
 1min,2027.01.02 11:05,47126.89,47156.00,47126.89,47156.00,94
 1min,2027.01.02 11:06,47155.97,47158.72,47133.76,47142.01,83
-1min,2027.01.02 11:07,47142.90,47142.90,47140.08,47140.08,2
+1min,2027.01.02 11:07,47142.90,47168.29,47140.08,47165.58,83
