@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 6:13 am Maldives time
+Written Sat 2 Jan, 6:14 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 6:13 am
-BTC 46966.11
+Sat 2 Jan, 6:14 am
+BTC 46960.63
 
 DECISION
 WAIT for the next BTC cross.
@@ -17,14 +17,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.07: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 22: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $21.94 profit
+MFI 23: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $21.99 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $3.59 profit
+Now about $3.65 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -45,21 +45,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 46500.00, round number, $466 away
-TP 2: 46334.72, today's low, $631 away
+TP 1: 46500.00, round number, $461 away
+TP 2: 46334.72, today's low, $626 away
 
 If you BUY
-TP 1: 47500.00, round number, $534 away
-TP 2: 48548.22, yesterday's low, $1582 away
+TP 1: 47500.00, round number, $539 away
+TP 2: 48548.22, yesterday's low, $1588 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 1:25 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 45h 52m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 45h 51m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 22:14,47701.69,47712.37,47666.01,47711.79,111
 1min,2027.01.01 22:15,47709.94,47721.97,47680.92,47691.83,126
 1min,2027.01.01 22:16,47691.09,47784.68,47688.29,47780.74,133
 1min,2027.01.01 22:17,47776.17,47894.59,47771.89,47885.60,169
@@ -238,4 +237,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 01:10,46942.55,46942.55,46898.98,46920.92,113
 1min,2027.01.02 01:11,46920.90,46938.26,46875.63,46892.20,120
 1min,2027.01.02 01:12,46890.55,46995.69,46878.88,46971.30,154
-1min,2027.01.02 01:13,46972.15,46972.15,46966.11,46966.11,7
+1min,2027.01.02 01:13,46972.15,46972.15,46937.67,46958.46,121
+1min,2027.01.02 01:14,46960.63,46960.63,46960.63,46960.63,1
