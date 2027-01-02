@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 7:32 am Maldives time
+Written Sat 2 Jan, 7:33 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 7:32 am
-BTC 47193.55
+Sat 2 Jan, 7:33 am
+BTC 47191.11
 
 DECISION
 WAIT for the next BTC cross.
@@ -19,14 +19,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.09: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 29: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $19.67 profit
+MFI 29: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $19.69 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $1.32 profit
+Now about $1.34 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -47,21 +47,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $194 away
-TP 2: 46500.00, round number, $694 away
+TP 1: 47000.00, round number, $191 away
+TP 2: 46500.00, round number, $691 away
 
 If you BUY
-TP 1: 47500.00, round number, $306 away
-TP 2: 48000.00, round number, $806 away
+TP 1: 47500.00, round number, $309 away
+TP 2: 48000.00, round number, $809 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: BUY from 6:30 am, target reached
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 44h 33m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 44h 32m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.01 23:33,47102.83,47133.17,47049.20,47125.66,214
 1min,2027.01.01 23:34,47127.22,47162.53,47118.29,47141.67,179
 1min,2027.01.01 23:35,47143.37,47160.72,47103.72,47155.12,151
 1min,2027.01.01 23:36,47157.64,47163.40,47117.02,47132.73,144
@@ -240,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 02:29,47149.81,47203.53,47149.77,47203.53,86
 1min,2027.01.02 02:30,47203.30,47251.65,47185.07,47189.75,145
 1min,2027.01.02 02:31,47188.36,47210.03,47181.33,47192.25,90
-1min,2027.01.02 02:32,47192.24,47193.55,47192.24,47193.55,2
+1min,2027.01.02 02:32,47192.24,47208.86,47176.63,47189.91,81
+1min,2027.01.02 02:33,47189.90,47191.11,47189.90,47191.11,2
