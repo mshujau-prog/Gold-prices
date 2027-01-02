@@ -1,8 +1,8 @@
-Written Sat 2 Jan, 4:59 pm Maldives time
+Written Sat 2 Jan, 5:00 pm Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 4:59 pm
-BTC 47118.11
+Sat 2 Jan, 5:00 pm
+BTC 47129.59
 
 DECISION
 BTC SELL cross is running. Too late to enter, wait for the next cross.
@@ -12,24 +12,24 @@ Target 46879.35
 Not the golden rule. Demo only.
 
 BOLLINGER, 1 hour
-No signal now. Next candle closes at 5:00 pm
-BUY if it closes below about 45821.23
-SELL if it closes above about 49499.52
-Upper band 49499.52
-Middle line 47660.37
-Lower band 45821.23
+No signal now. Next candle closes at 6:00 pm
+BUY if it closes below about 45824.97
+SELL if it closes above about 49303.94
+Upper band 49303.94
+Middle line 47564.46
+Lower band 45824.97
 Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
-DeMarker 0.20: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 45: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.42 profit
+DeMarker 0.23: no trade now. Last: SELL from 11:00 am, $4.91 loss
+MFI 50: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $20.31 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $2.07 profit
+Now about $1.96 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -42,7 +42,7 @@ Last 5 days: SELL
 
 Small signs, 4 of 6 BUY
 5 min lines: SELL
-RSI 56: BUY
+RSI 57: BUY
 MACD: SELL
 Parabolic: BUY
 15 min: BUY, since 2:30 pm
@@ -50,21 +50,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 47000.00, round number, $118 away
-TP 2: 46500.00, round number, $618 away
+TP 1: 47000.00, round number, $130 away
+TP 2: 46500.00, round number, $630 away
 
 If you BUY
-TP 1: 47500.00, round number, $382 away
-TP 2: 48000.00, round number, $882 away
+TP 1: 47500.00, round number, $370 away
+TP 2: 48000.00, round number, $870 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
 Last cross: SELL from 4:50 pm, still open, +$0.00
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 35h 06m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 35h 05m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 09:00,46890.65,46901.14,46875.57,46883.90,84
 1min,2027.01.02 09:01,46885.57,46890.59,46866.59,46890.59,89
 1min,2027.01.02 09:02,46890.46,46948.93,46879.54,46921.02,137
 1min,2027.01.02 09:03,46922.37,46954.63,46900.33,46937.79,139
@@ -243,4 +242,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 11:56,47125.22,47129.60,47101.37,47103.70,67
 1min,2027.01.02 11:57,47104.20,47113.98,47101.43,47108.51,61
 1min,2027.01.02 11:58,47108.79,47128.56,47108.78,47118.89,70
-1min,2027.01.02 11:59,47118.11,47118.11,47118.11,47118.11,1
+1min,2027.01.02 11:59,47118.11,47128.02,47115.81,47118.01,71
+1min,2027.01.02 12:00,47119.52,47129.59,47119.52,47129.59,8
