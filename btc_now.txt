@@ -1,14 +1,11 @@
-Written Sat 2 Jan, 11:45 am Maldives time
+Written Sat 2 Jan, 11:46 am Maldives time
 
 BTC MARKET CHECK
-Sat 2 Jan, 11:45 am
-BTC 46833.83
+Sat 2 Jan, 11:46 am
+BTC 46842.60
 
 DECISION
-BTC SELL cross just started.
-Entry 46830.01
-SL 46935.35
-Target 46630.01
+WAIT for the next BTC cross.
 Not the golden rule. Demo only.
 
 BOLLINGER, 1 hour
@@ -22,14 +19,14 @@ Last: BUY from 8:00 pm, $4.89 loss
 
 DEMARKER AND MFI, 1 hour
 DeMarker 0.07: no trade now. Last: SELL from 11:00 am, $4.91 loss
-MFI 26: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $23.26 profit
+MFI 26: SELL running from 9:00 am, entry 49160.12, SL 49651.72, now $23.18 profit
 
 RANGE SIGNAL, 4 hour
 SELL is running from 5:00 am
 Entry 47325.40
 SL 48082.61
 Target 46265.31
-Now about $4.92 profit
+Now about $4.83 profit
 
 SIDE NOW
 SELL side, MEDIUM
@@ -42,7 +39,7 @@ Last 5 days: SELL
 
 Small signs, 4 of 6 SELL
 5 min lines: SELL
-RSI 43: SELL
+RSI 44: SELL
 MACD: BUY
 Parabolic: BUY
 15 min: SELL, since 10:00 am
@@ -50,21 +47,20 @@ Parabolic: BUY
 
 LEVELS
 If you SELL
-TP 1: 46500.00, round number, $334 away
-TP 2: 46334.72, today's low, $499 away
+TP 1: 46500.00, round number, $343 away
+TP 2: 46334.72, today's low, $508 away
 
 If you BUY
-TP 1: 47000.00, round number, $166 away
-TP 2: 47500.00, round number, $666 away
+TP 1: 47000.00, round number, $157 away
+TP 2: 47500.00, round number, $657 away
 
 Today: 46334.72 to 49111.37, moved $2777
 
-Last cross: SELL from 11:45 am, still open, +$0.00
+Last cross: SELL from 11:45 am, closed, lines touched
 
-Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 40h 20m
+Gold is closed (New Year). Opens Mon 4 Jan, 4:05 am, in 40h 19m
 
 candle,time_utc,open,high,low,close,volume
-1min,2027.01.02 03:46,47294.64,47302.38,47269.08,47271.89,77
 1min,2027.01.02 03:47,47271.53,47289.75,47263.84,47267.48,86
 1min,2027.01.02 03:48,47266.60,47284.30,47266.60,47266.70,75
 1min,2027.01.02 03:49,47267.94,47279.51,47251.81,47256.25,81
@@ -243,4 +239,5 @@ candle,time_utc,open,high,low,close,volume
 1min,2027.01.02 06:42,46845.69,46903.67,46842.93,46886.52,116
 1min,2027.01.02 06:43,46884.45,46885.13,46865.16,46873.72,78
 1min,2027.01.02 06:44,46872.13,46872.52,46816.64,46831.85,119
-1min,2027.01.02 06:45,46830.01,46833.83,46816.63,46833.83,23
+1min,2027.01.02 06:45,46830.01,46863.58,46816.63,46843.12,102
+1min,2027.01.02 06:46,46842.86,46844.52,46842.54,46842.60,5
